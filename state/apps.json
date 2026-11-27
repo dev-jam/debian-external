@@ -1,1 +1,1988 @@
-{}
+{
+ "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.25.3-beta/freetube_0.25.3_beta_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "freetube"
+   ],
+   [
+    "Version",
+    "0.25.3"
+   ],
+   [
+    "License",
+    "AGPL-3.0-or-later"
+   ],
+   [
+    "Vendor",
+    "FreeTube Team <FreeTubeApp@protonmail.com>"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "FreeTube Team <FreeTubeApp@protonmail.com>"
+   ],
+   [
+    "Installed-Size",
+    "320674"
+   ],
+   [
+    "Depends",
+    "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0"
+   ],
+   [
+    "Recommends",
+    "libappindicator3-1"
+   ],
+   [
+    "Section",
+    "default"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://github.com/FreeTubeApp/FreeTube#readme"
+   ],
+   [
+    "Description",
+    "\n  A private YouTube client"
+   ]
+  ],
+  "filename": "FreeTubeApp/FreeTube/releases/download/v0.25.3-beta/freetube_0.25.3_beta_amd64.deb",
+  "id": "freetube",
+  "md5": "8101c191c1c79a5f400e2d4ee5b31eb6",
+  "package": "freetube",
+  "sha1": "d24daa9b578cd5cd9ba0599893177dfe6c0928cc",
+  "sha256": "3a75dc4ef65edf184222c3389855be4699d04cce321e9695bb2989a50db2ba5d",
+  "size": 99748088,
+  "tag": "v0.25.3-beta",
+  "verified": true,
+  "version": "0.25.3"
+ },
+ "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube_0.26.0_beta_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "freetube"
+   ],
+   [
+    "Version",
+    "0.26.0"
+   ],
+   [
+    "License",
+    "AGPL-3.0-or-later"
+   ],
+   [
+    "Vendor",
+    "FreeTube Team <noreply@example.com>"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "FreeTube Team <noreply@example.com>"
+   ],
+   [
+    "Installed-Size",
+    "294123"
+   ],
+   [
+    "Depends",
+    "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0"
+   ],
+   [
+    "Recommends",
+    "libappindicator3-1"
+   ],
+   [
+    "Section",
+    "default"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://github.com/FreeTubeApp/FreeTube#readme"
+   ],
+   [
+    "Description",
+    "\n  A private YouTube client"
+   ]
+  ],
+  "filename": "FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube_0.26.0_beta_amd64.deb",
+  "id": "freetube",
+  "md5": "21dbc4d0ee3776ed687257d7141d51d7",
+  "package": "freetube",
+  "sha1": "59e2a041936f383f920f57a4f15ca423a328f22e",
+  "sha256": "b8ae0441283843ada8b6506792cb2c872637a26cd73fffaa2ce19c42e617daa3",
+  "size": 101570648,
+  "tag": "v0.26.0-beta",
+  "verified": true,
+  "version": "0.26.0"
+ },
+ "https://github.com/axcore/tartube/releases/download/v2.5.231/python3-tartube_2.5.231-STRICT.deb": {
+  "architecture": "all",
+  "control": [
+   [
+    "Package",
+    "python3-tartube"
+   ],
+   [
+    "Source",
+    "tartube"
+   ],
+   [
+    "Version",
+    "2.5.231-1"
+   ],
+   [
+    "Architecture",
+    "all"
+   ],
+   [
+    "Maintainer",
+    "A S Lewis <aslewis@cpan.org>"
+   ],
+   [
+    "Installed-Size",
+    "13103"
+   ],
+   [
+    "Depends",
+    "python3-feedparser, python3-gi, python3-requests, python3:any, python3-pip"
+   ],
+   [
+    "Section",
+    "python"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://tartube.sourceforge.io"
+   ],
+   [
+    "Description",
+    "GUI front-end for youtube-dl and yt-dlp\n Tartube is a GUI front-end for youtube-dl, yt-dlp and other compatible video\n downloaders.\n .\n  - You can fetch a list of videos from your favourite channels and playlists on\n  YouTube, BitChute, and hundreds of other websites\n  - In buffering is an issue, you can download a temporary copy of a video\n  before automatically opening it in your favourite media player\n  - Tartube will organise your videos into convenient folders (if that's what\n  you want)\n  - Tartube can alert you when livestreams and debut videos are starting\n  (YouTube only)\n  - If you think the censors will remove a video, against the wishes of its\n  creators and before you've had a chance to watch it, Tartube can make an\n  archive copy\n  - Tartube won't manipulate search results, unsubscribe you from your favourite\n  channels or deliberately conceal videos\n  - Tartube is free and open-source software"
+   ]
+  ],
+  "filename": "axcore/tartube/releases/download/v2.5.231/python3-tartube_2.5.231-STRICT.deb",
+  "id": "tartube",
+  "md5": "a59ff799e73c5a6af144398debf3d09d",
+  "package": "python3-tartube",
+  "sha1": "fbfbf7f7e77b566ea77af325a4c950f0862c810d",
+  "sha256": "d4f7f96fa1c724c8b811e9b18eb0b0f3be3d5812407173635e33a8ff25ba4d9c",
+  "size": 3059208,
+  "tag": "v2.5.231",
+  "verified": true,
+  "version": "2.5.231-1"
+ },
+ "https://github.com/axcore/tartube/releases/download/v2.5.253/python3-tartube_2.5.253-STRICT.deb": {
+  "architecture": "all",
+  "control": [
+   [
+    "Package",
+    "python3-tartube"
+   ],
+   [
+    "Source",
+    "tartube"
+   ],
+   [
+    "Version",
+    "2.5.253-1"
+   ],
+   [
+    "Architecture",
+    "all"
+   ],
+   [
+    "Maintainer",
+    "A S Lewis <aslewis@cpan.org>"
+   ],
+   [
+    "Installed-Size",
+    "13183"
+   ],
+   [
+    "Depends",
+    "python3-feedparser, python3-gi, python3-requests, python3:any, python3-pip"
+   ],
+   [
+    "Section",
+    "python"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://tartube.sourceforge.io"
+   ],
+   [
+    "Description",
+    "GUI front-end for youtube-dl and yt-dlp\n Tartube is a GUI front-end for youtube-dl, yt-dlp and other compatible video\n downloaders.\n .\n  - You can fetch a list of videos from your favourite channels and playlists on\n  YouTube, BitChute, and hundreds of other websites\n  - In buffering is an issue, you can download a temporary copy of a video\n  before automatically opening it in your favourite media player\n  - Tartube will organise your videos into convenient folders (if that's what\n  you want)\n  - Tartube can alert you when livestreams and debut videos are starting\n  (YouTube only)\n  - If you think the censors will remove a video, against the wishes of its\n  creators and before you've had a chance to watch it, Tartube can make an\n  archive copy\n  - Tartube won't manipulate search results, unsubscribe you from your favourite\n  channels or deliberately conceal videos\n  - Tartube is free and open-source software"
+   ]
+  ],
+  "filename": "axcore/tartube/releases/download/v2.5.253/python3-tartube_2.5.253-STRICT.deb",
+  "id": "tartube",
+  "md5": "854321d0f30f5b284a290fa1cf5d62fd",
+  "package": "python3-tartube",
+  "sha1": "43c4d11f4042f782b38bf397694bd9744db6521e",
+  "sha256": "67ff8bb4c95ef3cda56d00f06d5e4e7b698b42f50e92ecb196e4932d05eb560a",
+  "size": 3086348,
+  "tag": "v2.5.253",
+  "verified": true,
+  "version": "2.5.253-1"
+ },
+ "https://github.com/clementine-player/Clementine/releases/download/1.4.6/clementine_1.4.6.trixie_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "clementine"
+   ],
+   [
+    "Version",
+    "1.4.6~trixie"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "David Sansome <me@davidsansome.com>"
+   ],
+   [
+    "Installed-Size",
+    "23770"
+   ],
+   [
+    "Depends",
+    "libasound2t64 (>= 1.0.16), libc6 (>= 2.38), libcdio19t64 (>= 2.1.0), libchromaprint1 (>= 1.3.2), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 4.0), libgl1, libglib2.0-0t64 (>= 2.80.0), libgpod4t64 (>= 0.6.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.8.0), libmtp9t64 (>= 1.1.0), libprotobuf32t64 (>= 3.21.12), libpulse0 (>= 0.99.1), libqt6concurrent6 (>= 6.1.2), libqt6core5compat6 (>= 6.6.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6network6 (>= 6.8.2), libqt6openglwidgets6 (>= 6.1.2), libqt6sql6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libqt6xml6 (>= 6.6.0), libsqlite3-0 (>= 3.6.11), libstdc++6 (>= 13.1), libtag2 (>= 2.0), libx11-6, zlib1g (>= 1:1.1.4), libqt6sql6-sqlite, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-ugly, gstreamer1.0-alsa, gstreamer1.0-pulseaudio, libprojectm-data | projectm-data"
+   ],
+   [
+    "Section",
+    "sound"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "http://www.clementine-player.org/"
+   ],
+   [
+    "Description",
+    "Modern music player and library organiser inspired by Amarok 1.4\n Clementine focuses on a fast and easy-to-use interface for searching and\n playing your music.\n .\n Features include:\n   * Search and play your local music library\n   * Listen to internet radio from Last.fm, SomaFM, IntergalacticFM, Magnatune,\n     Jamendo and Icecast\n   * Create smart playlists and dynamic playlists\n   * Tabbed playlists, import and export M3U, XSPF, PLS, ASX and CUE\n   * Visualisations from projectM\n   * Lyrics and artist biographies and photos\n   * Transcode music into MP3, Ogg Vorbis, Ogg Speex, FLAC or AAC\n   * Edit tags on MP3 and OGG files, organise your music\n   * Download missing album cover art from Last.fm\n   * Cross-platform - works on Windows, Mac OS X and Linux\n   * Native desktop notifications on Linux (libnotify) and Mac OS X (Growl)\n   * Remote control using a Wii Remote, MPRIS or the command-line\n   * Copy music to your iPod, iPhone, MTP or mass-storage USB player\n   * Queue manager"
+   ]
+  ],
+  "filename": "clementine-player/Clementine/releases/download/1.4.6/clementine_1.4.6.trixie_amd64.deb",
+  "id": "clementine",
+  "md5": "4a7e299697f034a7c63fc02aaaaafa54",
+  "package": "clementine",
+  "sha1": "c035579869c8c81c18a90f48050cae0a2f728d42",
+  "sha256": "db0f5664d80bd20b78dd4ed8320f71e0bac317af472a0cbaa4b8478caf0a1dcb",
+  "size": 6046568,
+  "tag": "1.4.6",
+  "verified": true,
+  "version": "1.4.6~trixie"
+ },
+ "https://github.com/clementine-player/Clementine/releases/download/1.4.7/clementine_1.4.7.trixie_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "clementine"
+   ],
+   [
+    "Version",
+    "1.4.7~trixie"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "David Sansome <me@davidsansome.com>"
+   ],
+   [
+    "Installed-Size",
+    "25410"
+   ],
+   [
+    "Depends",
+    "libasound2t64 (>= 1.0.16), libc6 (>= 2.38), libcdio19t64 (>= 2.1.0), libchromaprint1 (>= 1.3.2), libcurl4t64 (>= 7.16.2), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 4.0), libgl1, libglib2.0-0t64 (>= 2.80.0), libgpod4t64 (>= 0.6.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.8.0), libmtp9t64 (>= 1.1.0), libprotobuf32t64 (>= 3.21.12), libpulse0 (>= 0.99.1), libqt6concurrent6 (>= 6.1.2), libqt6core5compat6 (>= 6.6.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6network6 (>= 6.8.2), libqt6openglwidgets6 (>= 6.1.2), libqt6sql6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libqt6xml6 (>= 6.6.0), libsqlite3-0 (>= 3.6.11), libstdc++6 (>= 14), libtag2 (>= 2.0), libx11-6, zlib1g (>= 1:1.1.4), libqt6sql6-sqlite, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-ugly, gstreamer1.0-alsa, gstreamer1.0-pulseaudio, libprojectm-data | projectm-data"
+   ],
+   [
+    "Section",
+    "sound"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "http://www.clementine-player.org/"
+   ],
+   [
+    "Description",
+    "Modern music player and library organiser inspired by Amarok 1.4\n Clementine focuses on a fast and easy-to-use interface for searching and\n playing your music.\n .\n Features include:\n   * Search and play your local music library\n   * Listen to internet radio from Last.fm, SomaFM, IntergalacticFM, Magnatune,\n     Jamendo and Icecast\n   * Create smart playlists and dynamic playlists\n   * Tabbed playlists, import and export M3U, XSPF, PLS, ASX and CUE\n   * Visualisations from projectM\n   * Lyrics and artist biographies and photos\n   * Transcode music into MP3, Ogg Vorbis, Ogg Speex, FLAC or AAC\n   * Edit tags on MP3 and OGG files, organise your music\n   * Download missing album cover art from Last.fm\n   * Cross-platform - works on Windows, Mac OS X and Linux\n   * Native desktop notifications on Linux (libnotify) and Mac OS X (Growl)\n   * Remote control using a Wii Remote, MPRIS or the command-line\n   * Copy music to your iPod, iPhone, MTP or mass-storage USB player\n   * Queue manager"
+   ]
+  ],
+  "filename": "clementine-player/Clementine/releases/download/1.4.7/clementine_1.4.7.trixie_amd64.deb",
+  "id": "clementine",
+  "md5": "7f3c11ea165ff640249de693cd052ace",
+  "package": "clementine",
+  "sha1": "8ab2467f0a642779855dc2dbedf337c4d56ad397",
+  "sha256": "6f3c2d869fe4125ad46c80785cf577845c497af846a3ae67be63ad2d69ac65c2",
+  "size": 6627864,
+  "tag": "1.4.7",
+  "verified": true,
+  "version": "1.4.7~trixie"
+ },
+ "https://github.com/fastfetch-cli/fastfetch/releases/download/2.70.0/fastfetch-linux-amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35)"
+   ],
+   [
+    "Description",
+    "Fast neofetch-like system information tool\n fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance."
+   ],
+   [
+    "Homepage",
+    "https://github.com/fastfetch-cli/fastfetch"
+   ],
+   [
+    "Maintainer",
+    "Carter Li <zhangsongcui@live.cn>"
+   ],
+   [
+    "Package",
+    "fastfetch"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Section",
+    "devel"
+   ],
+   [
+    "Version",
+    "2.70.0"
+   ],
+   [
+    "Installed-Size",
+    "4493"
+   ]
+  ],
+  "filename": "fastfetch-cli/fastfetch/releases/download/2.70.0/fastfetch-linux-amd64.deb",
+  "id": "fastfetch",
+  "md5": "508e45806c6f3d1dc535002b371bac05",
+  "package": "fastfetch",
+  "sha1": "f0ce7c5139686fedd6f3c524e933fb09eb6436df",
+  "sha256": "06e9a1be9a863dc815f8a31a6b1abec7b29967be30084ffcc29c1bca072d801b",
+  "size": 1490960,
+  "tag": "2.70.0",
+  "verified": true,
+  "version": "2.70.0"
+ },
+ "https://github.com/fastfetch-cli/fastfetch/releases/download/2.71.0/fastfetch-linux-amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35)"
+   ],
+   [
+    "Description",
+    "Fast neofetch-like system information tool\n fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance."
+   ],
+   [
+    "Homepage",
+    "https://github.com/fastfetch-cli/fastfetch"
+   ],
+   [
+    "Maintainer",
+    "Carter Li <zhangsongcui@live.cn>"
+   ],
+   [
+    "Package",
+    "fastfetch"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Section",
+    "devel"
+   ],
+   [
+    "Version",
+    "2.71.0"
+   ],
+   [
+    "Installed-Size",
+    "4542"
+   ]
+  ],
+  "filename": "fastfetch-cli/fastfetch/releases/download/2.71.0/fastfetch-linux-amd64.deb",
+  "id": "fastfetch",
+  "md5": "f41e52ed90c0c99303e1de6bfdc594f1",
+  "package": "fastfetch",
+  "sha1": "b70a7b0c5702bfe79a48a25b177b6a4c178bcffc",
+  "sha256": "6dc0b71c03e58f9f981a6b3c62b4fa3fb30b9d5ee9fa783302c91ea4c2a3600e",
+  "size": 1512482,
+  "tag": "2.71.0",
+  "verified": true,
+  "version": "2.71.0"
+ },
+ "https://github.com/felixrieseberg/windows95/releases/download/v5.0.0/windows95_5.0.0_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "windows95"
+   ],
+   [
+    "Version",
+    "5.0.0"
+   ],
+   [
+    "Section",
+    "utils"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Depends",
+    "libgtk-3-0, libnotify4, libnss3, xdg-utils, libatspi2.0-0, libdrm2, libgbm1, libxcb-dri3-0, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs-bin"
+   ],
+   [
+    "Recommends",
+    "pulseaudio | libasound2"
+   ],
+   [
+    "Suggests",
+    "gir1.2-gnomekeyring-1.0, libgnome-keyring0, lsb-release"
+   ],
+   [
+    "Installed-Size",
+    "1483483"
+   ],
+   [
+    "Maintainer",
+    "Felix Rieseberg, felix@felixrieseberg.com"
+   ],
+   [
+    "Description",
+    "Windows 95, in an app. I'm sorry.\n Windows 95, in an app. I'm sorry."
+   ]
+  ],
+  "filename": "felixrieseberg/windows95/releases/download/v5.0.0/windows95_5.0.0_amd64.deb",
+  "id": "windows95",
+  "md5": "1665183788ae49c26f54f1b1c4259764",
+  "package": "windows95",
+  "sha1": "066a570a35faf92b84ad254be574d4b3b3b5fbb4",
+  "sha256": "fa11035453ab83c0cbc6d92f62f9e94a35939196f6eb0bcfd1b93cab80bad68f",
+  "size": 331246950,
+  "tag": "v5.0.0",
+  "verified": true,
+  "version": "5.0.0"
+ },
+ "https://github.com/felixrieseberg/windows95/releases/download/v5.0.1/windows95_5.0.1_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "windows95"
+   ],
+   [
+    "Version",
+    "5.0.1"
+   ],
+   [
+    "Section",
+    "utils"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Depends",
+    "libgtk-3-0, libnotify4, libnss3, xdg-utils, libatspi2.0-0, libdrm2, libgbm1, libxcb-dri3-0, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs-bin"
+   ],
+   [
+    "Recommends",
+    "pulseaudio | libasound2"
+   ],
+   [
+    "Suggests",
+    "gir1.2-gnomekeyring-1.0, libgnome-keyring0, lsb-release"
+   ],
+   [
+    "Installed-Size",
+    "1483483"
+   ],
+   [
+    "Maintainer",
+    "Felix Rieseberg, felix@felixrieseberg.com"
+   ],
+   [
+    "Description",
+    "Windows 95, in an app. I'm sorry.\n Windows 95, in an app. I'm sorry."
+   ]
+  ],
+  "filename": "felixrieseberg/windows95/releases/download/v5.0.1/windows95_5.0.1_amd64.deb",
+  "id": "windows95",
+  "md5": "dccfe6a8e26639be4dee7cffcee7173e",
+  "package": "windows95",
+  "sha1": "d1b609c818c0798fe5be8082d54907ad1ebdace6",
+  "sha256": "2fc660b984fd87230a4ff7bc207e30f9a8d0f95f6a92eb5942b2ecbbcd9d1f6e",
+  "size": 331246256,
+  "tag": "v5.0.1",
+  "verified": true,
+  "version": "5.0.1"
+ },
+ "https://github.com/geteduroam/linux-app/releases/download/0.15/geteduroam-cli_linux_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "geteduroam-cli"
+   ],
+   [
+    "Version",
+    "0.15.0+git-1"
+   ],
+   [
+    "Section",
+    ""
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "Jeroen Wijenbergh"
+   ],
+   [
+    "Installed-Size",
+    "14088"
+   ],
+   [
+    "Depends",
+    "network-manager"
+   ],
+   [
+    "Homepage",
+    "https://geteduroam.org/"
+   ],
+   [
+    "Description",
+    "Geteduroam CLI client for Linux distributions."
+   ]
+  ],
+  "filename": "geteduroam/linux-app/releases/download/0.15/geteduroam-cli_linux_amd64.deb",
+  "id": "geteduroam-cli",
+  "md5": "8a7c43ca2db48f73be468c0beac85982",
+  "package": "geteduroam-cli",
+  "sha1": "14ccd9e5a29a35d867d3eea3b518fca0820c34d6",
+  "sha256": "7d9690808494b38608c986be79d394f4b126f2435b21320074a2f035facd5998",
+  "size": 6026154,
+  "tag": "0.15",
+  "verified": true,
+  "version": "0.15.0+git-1"
+ },
+ "https://github.com/geteduroam/linux-app/releases/download/0.15/geteduroam-gui_linux_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "geteduroam-gui"
+   ],
+   [
+    "Version",
+    "0.15.0+git-1"
+   ],
+   [
+    "Section",
+    ""
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "Jeroen Wijenbergh"
+   ],
+   [
+    "Installed-Size",
+    "22092"
+   ],
+   [
+    "Depends",
+    "network-manager, libgtk-4-1, libadwaita-1-0, libnotify-bin"
+   ],
+   [
+    "Homepage",
+    "https://geteduroam.org/"
+   ],
+   [
+    "Description",
+    "Geteduroam GUI client for Linux distributions."
+   ]
+  ],
+  "filename": "geteduroam/linux-app/releases/download/0.15/geteduroam-gui_linux_amd64.deb",
+  "id": "geteduroam-gui",
+  "md5": "00ffa9021bc873f9cc048d4e54367970",
+  "package": "geteduroam-gui",
+  "sha1": "a7240e2e8953704073f8ad3c88bef5ab933bc33f",
+  "sha256": "178db949ac6629318cf3f936eceb2a8377aeedce0b763181a936cdd8163987fe",
+  "size": 7818790,
+  "tag": "0.15",
+  "verified": true,
+  "version": "0.15.0+git-1"
+ },
+ "https://github.com/geteduroam/linux-app/releases/download/0.16/geteduroam-cli_linux_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "geteduroam-cli"
+   ],
+   [
+    "Version",
+    "0.16.0+git-1"
+   ],
+   [
+    "Section",
+    ""
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "Jeroen Wijenbergh"
+   ],
+   [
+    "Installed-Size",
+    "14372"
+   ],
+   [
+    "Depends",
+    "network-manager"
+   ],
+   [
+    "Homepage",
+    "https://geteduroam.org/"
+   ],
+   [
+    "Description",
+    "Geteduroam CLI client for Linux distributions."
+   ]
+  ],
+  "filename": "geteduroam/linux-app/releases/download/0.16/geteduroam-cli_linux_amd64.deb",
+  "id": "geteduroam-cli",
+  "md5": "a6e142e2de7b34e4bd7a7bf9c178815e",
+  "package": "geteduroam-cli",
+  "sha1": "90705b67cb41042fb60fc09e7bfaba312b49b789",
+  "sha256": "1871276c9a30b4f1a3a767548d10d6edb64f56f0757edc1746178b39bbc959dd",
+  "size": 6147414,
+  "tag": "0.16",
+  "verified": true,
+  "version": "0.16.0+git-1"
+ },
+ "https://github.com/geteduroam/linux-app/releases/download/0.16/geteduroam-gui_linux_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "geteduroam-gui"
+   ],
+   [
+    "Version",
+    "0.16.0+git-1"
+   ],
+   [
+    "Section",
+    ""
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "Jeroen Wijenbergh"
+   ],
+   [
+    "Installed-Size",
+    "22180"
+   ],
+   [
+    "Depends",
+    "network-manager, libgtk-4-1, libadwaita-1-0, libnotify-bin"
+   ],
+   [
+    "Homepage",
+    "https://geteduroam.org/"
+   ],
+   [
+    "Description",
+    "Geteduroam GUI client for Linux distributions."
+   ]
+  ],
+  "filename": "geteduroam/linux-app/releases/download/0.16/geteduroam-gui_linux_amd64.deb",
+  "id": "geteduroam-gui",
+  "md5": "96cf68408808bf5fca7c5b72055ccabd",
+  "package": "geteduroam-gui",
+  "sha1": "485df764e17633c6ff021f05f3851ea8b6aed57b",
+  "sha256": "9f342d41598b08fa47b1035eee6d2a08a99819acd925a90d5e19de0a4eaa3380",
+  "size": 7929814,
+  "tag": "0.16",
+  "verified": true,
+  "version": "0.16.0+git-1"
+ },
+ "https://github.com/janhq/jan/releases/download/v0.8.7/Jan_0.8.7_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "jan"
+   ],
+   [
+    "Version",
+    "0.8.7"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Installed-Size",
+    "1508560"
+   ],
+   [
+    "Maintainer",
+    "Jan <service@jan.ai>"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Depends",
+    "libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0"
+   ],
+   [
+    "Description",
+    "Use offline LLMs with your own data. Run open source models like Llama2 or Falcon on your internal computers/servers.\n (none)"
+   ]
+  ],
+  "filename": "janhq/jan/releases/download/v0.8.7/Jan_0.8.7_amd64.deb",
+  "id": "jan",
+  "md5": "7b9a37d25b6da3fbf68076acce711268",
+  "package": "jan",
+  "sha1": "954f1172b980067eba4beeb9ac96994e49d6cdf3",
+  "sha256": "a414913bf0c3057b97cfe7a8b48674425318ff2e23a5aded5630ba2607697378",
+  "size": 1049214992,
+  "tag": "v0.8.7",
+  "verified": true,
+  "version": "0.8.7"
+ },
+ "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "jan"
+   ],
+   [
+    "Version",
+    "0.8.8"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Installed-Size",
+    "1531997"
+   ],
+   [
+    "Maintainer",
+    "Jan <service@jan.ai>"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Depends",
+    "libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0"
+   ],
+   [
+    "Description",
+    "Use offline LLMs with your own data. Run open source models like Llama2 or Falcon on your internal computers/servers.\n (none)"
+   ]
+  ],
+  "filename": "janhq/jan/releases/download/v0.8.8/Jan_0.8.8_amd64.deb",
+  "id": "jan",
+  "md5": "0516a7973b7d277a2edecdba92a1e1ce",
+  "package": "jan",
+  "sha1": "566daaccbb168f926aab27cf24feeb11ad043ba8",
+  "sha256": "ed8b23d763a0fa99bc87c400ace65ebd448f1b066596cc0b8ec0d18bd8842c38",
+  "size": 1062747932,
+  "tag": "v0.8.8",
+  "verified": true,
+  "version": "0.8.8"
+ },
+ "https://github.com/jnuyens/modulejail/releases/download/v1.6.2/modulejail_1.6.2_all.deb": {
+  "architecture": "all",
+  "control": [
+   [
+    "Package",
+    "modulejail"
+   ],
+   [
+    "Version",
+    "1.6.2"
+   ],
+   [
+    "Section",
+    "admin"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "all"
+   ],
+   [
+    "Maintainer",
+    "Jasper Nuyens <jnuyens@linuxbe.com>"
+   ],
+   [
+    "Depends",
+    "coreutils, findutils, awk | mawk | gawk | original-awk"
+   ],
+   [
+    "Recommends",
+    "curl | wget"
+   ],
+   [
+    "Homepage",
+    "https://modulejail.com"
+   ],
+   [
+    "Description",
+    "Shrink Linux kernel-module attack surface\n ModuleJail snapshots the set of currently loaded modules and writes a\n modprobe.d blacklist for every kernel module not currently in use,\n minus a built-in baseline and an optional sysadmin-supplied whitelist.\n .\n Aimed at Linux fleet operators who need to harden many servers against\n the wave of AI-assisted kernel privilege-escalation discoveries. Every\n additional loaded module is additional latent attack surface for the\n next disclosed CVE.\n .\n No daemon, no continuous monitoring, no AI inside the tool. One shell\n script, run once on a steady-state host, that writes one modprobe.d\n blacklist file."
+   ]
+  ],
+  "filename": "jnuyens/modulejail/releases/download/v1.6.2/modulejail_1.6.2_all.deb",
+  "id": "modulejail",
+  "md5": "e6cb01c0ee81ee16dea2abed7f9b2bb3",
+  "package": "modulejail",
+  "sha1": "b7ee03008767412a5570989f74659724bebfbd87",
+  "sha256": "9c868f8f668cd892c43641d6620b56f2a29f55af13838c0a19ae441a8bff64ef",
+  "size": 59008,
+  "tag": "v1.6.2",
+  "verified": true,
+  "version": "1.6.2"
+ },
+ "https://github.com/jnuyens/modulejail/releases/download/v1.6.3/modulejail_1.6.3_all.deb": {
+  "architecture": "all",
+  "control": [
+   [
+    "Package",
+    "modulejail"
+   ],
+   [
+    "Version",
+    "1.6.3"
+   ],
+   [
+    "Section",
+    "admin"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "all"
+   ],
+   [
+    "Maintainer",
+    "Jasper Nuyens <jnuyens@linuxbe.com>"
+   ],
+   [
+    "Depends",
+    "coreutils, findutils, awk | mawk | gawk | original-awk"
+   ],
+   [
+    "Recommends",
+    "curl | wget"
+   ],
+   [
+    "Homepage",
+    "https://modulejail.com"
+   ],
+   [
+    "Description",
+    "Shrink Linux kernel-module attack surface\n ModuleJail snapshots the set of currently loaded modules and writes a\n modprobe.d blacklist for every kernel module not currently in use,\n minus a built-in baseline and an optional sysadmin-supplied whitelist.\n .\n Aimed at Linux fleet operators who need to harden many servers against\n the wave of AI-assisted kernel privilege-escalation discoveries. Every\n additional loaded module is additional latent attack surface for the\n next disclosed CVE.\n .\n No daemon, no continuous monitoring, no AI inside the tool. One shell\n script, run once on a steady-state host, that writes one modprobe.d\n blacklist file."
+   ]
+  ],
+  "filename": "jnuyens/modulejail/releases/download/v1.6.3/modulejail_1.6.3_all.deb",
+  "id": "modulejail",
+  "md5": "88ee2626a77668304b39d539e66069d2",
+  "package": "modulejail",
+  "sha1": "ab3b1513c62838d86e81a95752d3e4e25d5188b0",
+  "sha256": "3fc164b2e64a337311dd7dbabf1274d574cf1c9696d8ad07b43f7974abcea57d",
+  "size": 61258,
+  "tag": "v1.6.3",
+  "verified": true,
+  "version": "1.6.3"
+ },
+ "https://github.com/joske/yserver/releases/download/v1.8.0/yserver_1.8.0-1_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "yserver"
+   ],
+   [
+    "Version",
+    "1.8.0-1"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "Jos Dehaes <jos.dehaes@gmail.com>"
+   ],
+   [
+    "Installed-Size",
+    "10620"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.39), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.4.2), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.2), libinput10 (>= 1.19.1), libudev1 (>= 183), libxkbcommon0 (>= 0.6.1), libxshmfence1, libvulkan1, xauth, xkb-data"
+   ],
+   [
+    "Recommends",
+    "mesa-vulkan-drivers, xfonts-base"
+   ],
+   [
+    "Suggests",
+    "lightdm"
+   ],
+   [
+    "Section",
+    "x11"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://github.com/joske/yserver"
+   ],
+   [
+    "Description",
+    "modern X11 server written from scratch in Rust (DRM/KMS + Vulkan)\n yserver is a modern X11 server written from scratch in Rust. The goal is not\n to clone Xorg but to provide a practical X11 server that runs real desktop\n environments, window managers and applications on modern Linux while dropping\n legacy baggage (multiple screens, non-TrueColor visuals, indirect GLX, the\n DDX driver ABI, endian-swapped clients, and so on).\n .\n It drives the GPU directly through atomic DRM/KMS and composites with Vulkan.\n There is no seat manager: it opens /dev/dri and /dev/input directly, so the\n user running it needs access to both (see /usr/share/doc/yserver/setup.md).\n It runs full MATE/XFCE/Cinnamon/Plasma desktops and window managers such as\n FVWM3, e16 and wmaker, and implements a broad set of extensions (Composite,\n DAMAGE, DRI3, GLX, Present, RANDR, RENDER, SHAPE, SYNC, XFIXES, XInput, and\n more).\n .\n This package provides the standalone DRM/KMS server (yserver) and starty(1),\n a startx-style launcher for running it from a console."
+   ]
+  ],
+  "filename": "joske/yserver/releases/download/v1.8.0/yserver_1.8.0-1_amd64.deb",
+  "id": "yserver",
+  "md5": "b8822e100d96470a6a2a79ebc3356bff",
+  "package": "yserver",
+  "sha1": "a2ded6402600a64058f354b4a5b819ebf163cbe3",
+  "sha256": "098e03a277a62ef5641f04b2c8214556b441075177ec00ca01ebfb5c7f052de8",
+  "size": 3049700,
+  "tag": "v1.8.0",
+  "verified": true,
+  "version": "1.8.0-1"
+ },
+ "https://github.com/joske/yserver/releases/download/v1.9.0/yserver_1.9.0-1_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "yserver"
+   ],
+   [
+    "Version",
+    "1.9.0-1"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "Jos Dehaes <jos.dehaes@gmail.com>"
+   ],
+   [
+    "Installed-Size",
+    "10906"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.39), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.4.2), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.2), libinput10 (>= 1.19.1), libudev1 (>= 183), libxkbcommon0 (>= 0.6.1), libxshmfence1, libvulkan1, xauth, xkb-data"
+   ],
+   [
+    "Recommends",
+    "mesa-vulkan-drivers, xfonts-base"
+   ],
+   [
+    "Suggests",
+    "lightdm"
+   ],
+   [
+    "Section",
+    "x11"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://github.com/joske/yserver"
+   ],
+   [
+    "Description",
+    "modern X11 server written from scratch in Rust (DRM/KMS + Vulkan)\n yserver is a modern X11 server written from scratch in Rust. The goal is not\n to clone Xorg but to provide a practical X11 server that runs real desktop\n environments, window managers and applications on modern Linux while dropping\n legacy baggage (multiple screens, non-TrueColor visuals, indirect GLX, the\n DDX driver ABI, endian-swapped clients, and so on).\n .\n It drives the GPU directly through atomic DRM/KMS and composites with Vulkan.\n There is no seat manager: it opens /dev/dri and /dev/input directly, so the\n user running it needs access to both (see /usr/share/doc/yserver/setup.md).\n It runs full MATE/XFCE/Cinnamon/Plasma desktops and window managers such as\n FVWM3, e16 and wmaker, and implements a broad set of extensions (Composite,\n DAMAGE, DRI3, GLX, Present, RANDR, RENDER, SHAPE, SYNC, XFIXES, XInput, and\n more).\n .\n This package provides the standalone DRM/KMS server (yserver) and starty(1),\n a startx-style launcher for running it from a console."
+   ]
+  ],
+  "filename": "joske/yserver/releases/download/v1.9.0/yserver_1.9.0-1_amd64.deb",
+  "id": "yserver",
+  "md5": "151cfb5758fc8d9f757194ef76f495c7",
+  "package": "yserver",
+  "sha1": "b3cfdf0b58c3607bfd79465db67249eb9fb03b9c",
+  "sha256": "dd2141c58cec010ec989c4198d7957f2e3656031a709be88e14ad1cefe2de952",
+  "size": 3149344,
+  "tag": "v1.9.0",
+  "verified": true,
+  "version": "1.9.0-1"
+ },
+ "https://github.com/marktext/marktext/releases/download/v0.22.0/marktext-linux-0.22.0.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "marktext"
+   ],
+   [
+    "Version",
+    "0.22.0"
+   ],
+   [
+    "License",
+    "unknown"
+   ],
+   [
+    "Vendor",
+    "MarkText Contributors"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "MarkText Contributors"
+   ],
+   [
+    "Installed-Size",
+    "450706"
+   ],
+   [
+    "Depends",
+    "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0"
+   ],
+   [
+    "Recommends",
+    "libappindicator3-1"
+   ],
+   [
+    "Section",
+    "default"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://github.com/marktext/marktext"
+   ],
+   [
+    "Description",
+    "\n  A simple and elegant open-source markdown editor that focused on speed and usability."
+   ]
+  ],
+  "filename": "marktext/marktext/releases/download/v0.22.0/marktext-linux-0.22.0.deb",
+  "id": "marktext",
+  "md5": "96e2c3a3fed2a73dda53675840863f1f",
+  "package": "marktext",
+  "sha1": "eeeba7eedf40375191b2cd1751b94a3ecc554c7c",
+  "sha256": "000f4c9ab1a65691a782aeab145b8d228a3e4f3be330962464cbfe39cd5c861d",
+  "size": 126675616,
+  "tag": "v0.22.0",
+  "verified": true,
+  "version": "0.22.0"
+ },
+ "https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-linux-0.23.0.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "marktext"
+   ],
+   [
+    "Version",
+    "0.23.0"
+   ],
+   [
+    "License",
+    "unknown"
+   ],
+   [
+    "Vendor",
+    "MarkText Contributors"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "MarkText Contributors"
+   ],
+   [
+    "Installed-Size",
+    "450777"
+   ],
+   [
+    "Depends",
+    "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libasound2t64 | libasound2, libgbm1"
+   ],
+   [
+    "Recommends",
+    "libappindicator3-1"
+   ],
+   [
+    "Section",
+    "default"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://github.com/marktext/marktext"
+   ],
+   [
+    "Description",
+    "\n  A simple and elegant open-source markdown editor that focused on speed and usability."
+   ]
+  ],
+  "filename": "marktext/marktext/releases/download/v0.23.0/marktext-linux-0.23.0.deb",
+  "id": "marktext",
+  "md5": "bb8693f13cf1b76edd96be010cc0f854",
+  "package": "marktext",
+  "sha1": "2a01be5eecc764b15aaa3316e8e36a1e04b8aa90",
+  "sha256": "08ca17b684668b0c5ef927b81ace69b2ba420e2e89a3fd7a9f192bab7443807d",
+  "size": 126657272,
+  "tag": "v0.23.0",
+  "verified": true,
+  "version": "0.23.0"
+ },
+ "https://github.com/matheus-git/systemd-manager-tui/releases/download/v1.2.5/systemd-manager-tui_1.2.5_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "systemd-manager-tui"
+   ],
+   [
+    "Version",
+    "1.2.5-1"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Homepage",
+    "https://github.com/matheus-git/systemd-manager-tui"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Maintainer",
+    "Matheus-git <mathiew0@gmail.com>"
+   ],
+   [
+    "Installed-Size",
+    "7873"
+   ],
+   [
+    "Depends",
+    ""
+   ],
+   [
+    "Description",
+    "TUI for managing systemd services\n # Systemd manager tui\n .\n ![rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)\n .\n A TUI application for managing systemd services.\n .\n This tool allows you to manage systemd services with ease. You can view logs,\n list services, view properties, edit unit files, and control their lifecycle:\n start, stop, restart, mask, unmask, enable, and disable using the D-Bus API. It\n also supports Vim-like navigation. It is possible to navigate between system\n and user units and choose to list only running services or all units.\n .\n ## Quick Preview\n .\n ![screenshot_list](https://raw.githubusercontent.com/matheus-git/systemd-manager-tui/main/assets/systemd-manager-tui.gif)\n .\n View\n [screenshots](https://github.com/matheus-git/systemd-manager-tui/blob/main/docs/screenshots.md)\n .\n ## Usage\n .\n ```bash\n systemd-manager-tui\n .\n # With a filter\n systemd-manager-tui -f docker\n ```\n .\n ## Install\n .\n After installation, you can create an `alias` to make it easier to use.\n .\n ### Ubuntu (recommended)\n .\n     sudo dpkg -i ./systemd-manager-tui_x.x.x-x_amd64.deb \n .\n Download the .deb file from\n [Releases](https://github.com/matheus-git/systemd-manager-tui/releases)\n .\n ### Fedora (recommended)\n .\n     sudo dnf install ./systemd-manager-tui_x.x.x-x_x86_64.rpm\n .\n Download the .rpm file from\n [Releases](https://github.com/matheus-git/systemd-manager-tui/releases)\n .\n ### Arch linux\n .\n     yay -S systemd-manager-tui\n .\n https://aur.archlinux.org/packages/systemd-manager-tui\n .\n ### NixOS\n     nix run github:matheus-git/systemd-manager-tui\n .\n NixOS with flakes [Read here](docs/flakes.md)\n ### Binary\n .\n     chmod +x systemd-manager-tui\n     ./systemd-manager-tui\n Download binary from\n [Releases](https://github.com/matheus-git/systemd-manager-tui/releases)\n .\n ### Cargo\n .\n     cargo install --locked systemd-manager-tui\n .\n ## Main libraries\n .\n - ratatui - 0.29.0\n - zbus - 5.5.0\n .\n ## Contributing\n .\n Contributions are welcome! Please open an issue or submit a pull request for\n any improvements or bug fixes.\n .\n ## \ud83d\udcdd License\n .\n This project is open-source under the MIT License."
+   ]
+  ],
+  "filename": "matheus-git/systemd-manager-tui/releases/download/v1.2.5/systemd-manager-tui_1.2.5_amd64.deb",
+  "id": "systemd-manager-tui",
+  "md5": "d012f1cdd40495b6f36664befae873d3",
+  "package": "systemd-manager-tui",
+  "sha1": "d51d8378162f65c85c3faad1c5cd905b32a1e707",
+  "sha256": "26843579634740fb04f2b5fc018101bd46aa1fe50e97b03c40775f6663210565",
+  "size": 2131504,
+  "tag": "v1.2.5",
+  "verified": true,
+  "version": "1.2.5-1"
+ },
+ "https://github.com/matheus-git/systemd-manager-tui/releases/download/v1.3.0/systemd-manager-tui_1.3.0_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "systemd-manager-tui"
+   ],
+   [
+    "Version",
+    "1.3.0-1"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Homepage",
+    "https://github.com/matheus-git/systemd-manager-tui"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Maintainer",
+    "Matheus-git <mathiew0@gmail.com>"
+   ],
+   [
+    "Installed-Size",
+    "8545"
+   ],
+   [
+    "Depends",
+    "systemd"
+   ],
+   [
+    "Recommends",
+    "default-dbus-session-bus | dbus-session-bus"
+   ],
+   [
+    "Description",
+    "TUI for managing systemd services\n # Systemd manager tui\n .\n ![rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)\n .\n A TUI application for managing systemd services.\n .\n This tool allows you to manage systemd services with ease. You can view logs,\n list services, view properties, edit unit files, and control their lifecycle:\n start, stop, restart, mask, unmask, enable, and disable using the D-Bus API. It\n also supports Vim-like navigation. It is possible to navigate between system\n and user units and choose to list only running services or all units.\n .\n ## Quick Preview\n .\n ![screenshot_list](https://raw.githubusercontent.com/matheus-git/systemd-manager-tui/main/assets/systemd-manager-tui.gif)\n .\n View\n [screenshots](https://github.com/matheus-git/systemd-manager-tui/blob/main/docs/screenshots.md)\n .\n ## Usage\n .\n ```bash\n systemd-manager-tui\n .\n # With a filter\n systemd-manager-tui -f docker\n .\n # Without watching system and user units for failure notifications\n systemd-manager-tui -n\n # or: systemd-manager-tui --no-notifications\n ```\n .\n ## Install\n .\n After installation, you can create an `alias` to make it easier to use.\n .\n ### Ubuntu (recommended)\n .\n     sudo dpkg -i ./systemd-manager-tui_x.x.x-x_amd64.deb \n .\n Download the .deb file from\n [Releases](https://github.com/matheus-git/systemd-manager-tui/releases)\n .\n ### Fedora (recommended)\n .\n     sudo dnf install ./systemd-manager-tui_x.x.x-x_x86_64.rpm\n .\n Download the .rpm file from\n [Releases](https://github.com/matheus-git/systemd-manager-tui/releases)\n .\n ### Building packages\n .\n Build native and cross-compiled binaries, DEBs, and RPMs with:\n .\n ```sh\n ./build.sh\n ```\n .\n The script selects the RPM architecture and binary asset automatically. To\n regenerate packages\n from binaries that already exist under `target/<triple>/release/`, use:\n .\n ```sh\n ./build.sh --rpm-only\n ./build.sh --deb-only\n ./build.sh --packages-only\n ```\n .\n Before packaging, the script rejects stale binaries, verifies the ELF target\n architecture, and\n runs the binary's `--version` command when the target is native or a compatible\n QEMU runner is\n installed.\n .\n To build or package only one architecture, combine an option with `--target`:\n .\n ```sh\n ./build.sh --rpm-only --target aarch64-unknown-linux-musl\n ./build.sh --skip-native --target x86_64-unknown-linux-musl\n ```\n .\n ### Arch linux\n .\n     yay -S systemd-manager-tui\n .\n https://aur.archlinux.org/packages/systemd-manager-tui\n .\n ### NixOS\n     nix run github:matheus-git/systemd-manager-tui\n .\n NixOS with flakes [Read here](docs/flakes.md)\n ### Binary\n .\n     chmod +x systemd-manager-tui\n     ./systemd-manager-tui\n Download binary from\n [Releases](https://github.com/matheus-git/systemd-manager-tui/releases)\n .\n ### Cargo\n .\n     cargo install --locked systemd-manager-tui\n .\n ## Main libraries\n .\n - ratatui - 0.29.0\n - zbus - 5.5.0\n .\n ## Testing\n .\n Run the regular test suite with:\n .\n ```bash\n cargo test\n ```\n .\n The regular suite includes unit, application-flow, and Ratatui rendering tests\n using `TestBackend`, so it does not require an interactive terminal or a\n running systemd instance.\n .\n Real integration tests against the system and user D-Bus buses are available as\n an opt-in suite. Run them on a systemd-based Linux host where the current user\n has an active user manager and both `systemctl` and `systemd-run` are\n available:\n .\n ```bash\n cargo test infrastructure::systemd_service_adapter::tests -- --ignored\n --test-threads=1\n ```\n .\n The integration suite reads real system units and creates an isolated transient\n user service to exercise lifecycle operations. The temporary service is stopped\n and cleaned up automatically. These tests are ignored during a regular `cargo\n test` so environments without systemd, such as many CI containers, continue to\n work.\n .\n ## Contributing\n .\n Contributions are welcome! Please open an issue or submit a pull request for\n any improvements or bug fixes.\n .\n ## \ud83d\udcdd License\n .\n This project is open-source under the MIT License."
+   ]
+  ],
+  "filename": "matheus-git/systemd-manager-tui/releases/download/v1.3.0/systemd-manager-tui_1.3.0_amd64.deb",
+  "id": "systemd-manager-tui",
+  "md5": "5fc9e30bf012a46b2c66d610be51e2f2",
+  "package": "systemd-manager-tui",
+  "sha1": "798a947b682e4703cef85875c08238872946210f",
+  "sha256": "e078620f5051baa055eebd0946d77b2ac96d456a1287c6d4f3f509024784e4e1",
+  "size": 2144864,
+  "tag": "v1.3.0",
+  "verified": true,
+  "version": "1.3.0-1"
+ },
+ "https://github.com/navidrome/navidrome/releases/download/v0.64.1/navidrome_0.64.1_linux_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "navidrome"
+   ],
+   [
+    "Version",
+    "0.64.1"
+   ],
+   [
+    "Section",
+    ""
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Architecture-Variant",
+    "amd64v1"
+   ],
+   [
+    "Maintainer",
+    "Deluan Quint\u00e3o <deluan at navidrome.org>"
+   ],
+   [
+    "Installed-Size",
+    "71518"
+   ],
+   [
+    "Depends",
+    "ffmpeg"
+   ],
+   [
+    "Suggests",
+    "mpv"
+   ],
+   [
+    "Homepage",
+    "https://navidrome.org"
+   ],
+   [
+    "Description",
+    "\ud83c\udfa7\u2601 Your Personal Streaming Service"
+   ]
+  ],
+  "filename": "navidrome/navidrome/releases/download/v0.64.1/navidrome_0.64.1_linux_amd64.deb",
+  "id": "navidrome",
+  "md5": "5fe0dc7901e9299c130065fe2d4b9858",
+  "package": "navidrome",
+  "sha1": "90fea07ef280f9d3c52b62de92148a4ae9e4c56e",
+  "sha256": "8f1b249fe300b5cb26989b091d9f73dcc1c00e7b03e12916de15cee9bc9989d1",
+  "size": 24691756,
+  "tag": "v0.64.1",
+  "verified": true,
+  "version": "0.64.1"
+ },
+ "https://github.com/navidrome/navidrome/releases/download/v0.64.2/navidrome_0.64.2_linux_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "navidrome"
+   ],
+   [
+    "Version",
+    "0.64.2"
+   ],
+   [
+    "Section",
+    ""
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Architecture-Variant",
+    "amd64v1"
+   ],
+   [
+    "Maintainer",
+    "Deluan Quint\u00e3o <deluan at navidrome.org>"
+   ],
+   [
+    "Installed-Size",
+    "71534"
+   ],
+   [
+    "Depends",
+    "ffmpeg"
+   ],
+   [
+    "Suggests",
+    "mpv"
+   ],
+   [
+    "Homepage",
+    "https://navidrome.org"
+   ],
+   [
+    "Description",
+    "\ud83c\udfa7\u2601 Your Personal Streaming Service"
+   ]
+  ],
+  "filename": "navidrome/navidrome/releases/download/v0.64.2/navidrome_0.64.2_linux_amd64.deb",
+  "id": "navidrome",
+  "md5": "177d4d32527c3c9e12ab166809a9be0c",
+  "package": "navidrome",
+  "sha1": "a4d34e12c3d41a8258bfad6ea26b5edbea2592b1",
+  "sha256": "b9ecb35eb6e042d6b019d504c0df40fa676f9a5a18db6513f551e124af7085e3",
+  "size": 24701478,
+  "tag": "v0.64.2",
+  "verified": true,
+  "version": "0.64.2"
+ },
+ "https://github.com/pipeweaver/pipeweaver/releases/download/v0.1.6/pipeweaver_0.1.6-1_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "pipeweaver"
+   ],
+   [
+    "Version",
+    "0.1.6-1"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Homepage",
+    "https://pipeweaver.github.io/"
+   ],
+   [
+    "Section",
+    "sound"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Maintainer",
+    "Craig McLure <craig@mclure.net>"
+   ],
+   [
+    "Installed-Size",
+    "18256"
+   ],
+   [
+    "Depends",
+    "libqt6webenginewidgets6 (>= 6.2.0), pipewire (>=1.0.5), qml6-module-qtqml-workerscript (>= 6.2.0), qml6-module-qtquick (>= 6.2.0), qml6-module-qtquick-controls (>= 6.2.0), qml6-module-qtquick-templates (>= 6.2.0), qml6-module-qtquick-window (>= 6.2.0), qml6-module-qtwebengine (>= 6.2.0)"
+   ],
+   [
+    "Conflicts",
+    "pipeweaver-app"
+   ],
+   [
+    "Description",
+    "A tool for audio control and routing via Pipewire\n A tool for audio control and routing via Pipewire"
+   ]
+  ],
+  "filename": "pipeweaver/pipeweaver/releases/download/v0.1.6/pipeweaver_0.1.6-1_amd64.deb",
+  "id": "pipeweaver",
+  "md5": "cee29672ce0e7b9b2e85d372489e8844",
+  "package": "pipeweaver",
+  "sha1": "336be48e9e0b409efa07a427438cc3c79934a518",
+  "sha256": "cb4f78c59fc4bcda2548198ae31613ee06cbbd8dfdbe3aa19a1786da6aa73333",
+  "size": 4773576,
+  "tag": "v0.1.6",
+  "verified": true,
+  "version": "0.1.6-1"
+ },
+ "https://github.com/pipeweaver/pipeweaver/releases/download/v0.1.9/pipeweaver_0.1.9-1_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "pipeweaver"
+   ],
+   [
+    "Version",
+    "0.1.9-1"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Homepage",
+    "https://pipeweaver.github.io/"
+   ],
+   [
+    "Section",
+    "sound"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Maintainer",
+    "Craig McLure <craig@mclure.net>"
+   ],
+   [
+    "Installed-Size",
+    "18575"
+   ],
+   [
+    "Depends",
+    "libqt6webenginewidgets6 (>= 6.2.0), pipewire (>=1.0.5), qml6-module-qtqml-workerscript (>= 6.2.0), qml6-module-qtquick (>= 6.2.0), qml6-module-qtquick-controls (>= 6.2.0), qml6-module-qtquick-templates (>= 6.2.0), qml6-module-qtquick-window (>= 6.2.0), qml6-module-qtwebengine (>= 6.2.0)"
+   ],
+   [
+    "Conflicts",
+    "pipeweaver-app"
+   ],
+   [
+    "Description",
+    "A tool for audio control and routing via Pipewire\n A tool for audio control and routing via Pipewire"
+   ]
+  ],
+  "filename": "pipeweaver/pipeweaver/releases/download/v0.1.9/pipeweaver_0.1.9-1_amd64.deb",
+  "id": "pipeweaver",
+  "md5": "c74dc0a9a36f932916416e68fb8bca1f",
+  "package": "pipeweaver",
+  "sha1": "1f43cf5d2f4426826642e6c35ce6b4f7a824906f",
+  "sha256": "8f0df036a07fb22193f1330e4b83121acd3d6b9e101f1ffb020517bf21b59791",
+  "size": 4860620,
+  "tag": "v0.1.9",
+  "verified": true,
+  "version": "0.1.9-1"
+ },
+ "https://github.com/rescuezilla/rescuezilla/releases/download/2.6.1/rescuezilla_2.6.1-1_all.deb": {
+  "architecture": "all",
+  "control": [
+   [
+    "Package",
+    "rescuezilla"
+   ],
+   [
+    "Version",
+    "2.6.1-1"
+   ],
+   [
+    "Architecture",
+    "all"
+   ],
+   [
+    "Maintainer",
+    "Shasheen Ediriweera <rescuezilla@gmail.com>"
+   ],
+   [
+    "Installed-Size",
+    "3052"
+   ],
+   [
+    "Depends",
+    "smbclient, fsarchiver, partclone, pv, pigz, nmap, os-prober, gvfs, cifs-utils, sshfs, sshpass, nfs-common, file, xdg-utils, libnotify-bin, lshw, pciutils, yad, hdparm, pbzip2, lzop, pixz, plzip, lrzip, zstd, fatresize, archivemount, nbd-server, nbd-client, python3-babel, clonezilla, lvm2, binutils, smartmontools, qemu-utils, efibootmgr, bsdmainutils"
+   ],
+   [
+    "Recommends",
+    "partimage, ecryptfs-utils, nbdkit, python3-whichcraft"
+   ],
+   [
+    "Section",
+    "admin"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://rescuezilla.com"
+   ],
+   [
+    "Description",
+    "Graphical hard drive backup and restore\n Rescuezilla is an easy-to-use disk cloning and imaging application that's\n fully compatible with Clonezilla \u2014 the industry-standard trusted by tens\n of millions. For many people, the alternative open-source tools such as\n Clonezilla are intimidating and difficult to use, so Rescuezilla provides\n an easy-to-use graphical environment like the leading commercial tools,\n Acronis True Image and Macrium Reflect."
+   ]
+  ],
+  "filename": "rescuezilla/rescuezilla/releases/download/2.6.1/rescuezilla_2.6.1-1_all.deb",
+  "id": "rescuezilla",
+  "md5": "3a2dfd04b3b86ee95b45e4cedf33e397",
+  "package": "rescuezilla",
+  "sha1": "9fb44abd3a81bf1d21628fb70e5c9001e5078a13",
+  "sha256": "add3a4cd132581588a08aa189f2ad925231ad2ec051a829ea681971b55608664",
+  "size": 544874,
+  "tag": "2.6.1",
+  "verified": true,
+  "version": "2.6.1-1"
+ },
+ "https://github.com/rescuezilla/rescuezilla/releases/download/2.6.2/rescuezilla_2.6.2-1_all.deb": {
+  "architecture": "all",
+  "control": [
+   [
+    "Package",
+    "rescuezilla"
+   ],
+   [
+    "Version",
+    "2.6.2-1"
+   ],
+   [
+    "Architecture",
+    "all"
+   ],
+   [
+    "Maintainer",
+    "Shasheen Ediriweera <rescuezilla@gmail.com>"
+   ],
+   [
+    "Installed-Size",
+    "3293"
+   ],
+   [
+    "Depends",
+    "smbclient, fsarchiver, partclone, pv, pigz, nmap, os-prober, gvfs, cifs-utils, sshfs, sshpass, nfs-common, file, xdg-utils, libnotify-bin, lshw, pciutils, yad, hdparm, pbzip2, lzop, pixz, plzip, lrzip, zstd, fatresize, archivemount, nbd-server, nbd-client, python3-babel, clonezilla, lvm2, binutils, smartmontools, qemu-utils, efibootmgr, bsdmainutils"
+   ],
+   [
+    "Recommends",
+    "partimage, ecryptfs-utils, nbdkit, python3-whichcraft"
+   ],
+   [
+    "Section",
+    "admin"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://rescuezilla.com"
+   ],
+   [
+    "Description",
+    "Graphical hard drive backup and restore\n Rescuezilla is an easy-to-use disk cloning and imaging application that's\n fully compatible with Clonezilla \u2014 the industry-standard trusted by tens\n of millions. For many people, the alternative open-source tools such as\n Clonezilla are intimidating and difficult to use, so Rescuezilla provides\n an easy-to-use graphical environment like the leading commercial tools,\n Acronis True Image and Macrium Reflect."
+   ]
+  ],
+  "filename": "rescuezilla/rescuezilla/releases/download/2.6.2/rescuezilla_2.6.2-1_all.deb",
+  "id": "rescuezilla",
+  "md5": "50a6e536edcdc6aaec538c492e1f5f35",
+  "package": "rescuezilla",
+  "sha1": "a30ca42625c46a749d3418ffcd48eed4a49ab619",
+  "sha256": "5a97b79660f644662f6a16080743ec1f5e3ae80aa8a6a602377aa22982c1842b",
+  "size": 571846,
+  "tag": "2.6.2",
+  "verified": true,
+  "version": "2.6.2-1"
+ },
+ "https://github.com/rgwood/systemctl-tui/releases/download/v0.7.0/systemctl-tui_0.7.0-1_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "systemctl-tui"
+   ],
+   [
+    "Version",
+    "0.7.0-1"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Homepage",
+    "https://github.com/rgwood/systemctl-tui"
+   ],
+   [
+    "Section",
+    "admin"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Maintainer",
+    "Reilly Wood"
+   ],
+   [
+    "Installed-Size",
+    "5081"
+   ],
+   [
+    "Depends",
+    ""
+   ],
+   [
+    "Description",
+    "A simple TUI for interacting with systemd services and their logs\n systemctl-tui is a fast, simple terminal user interface for interacting with\n systemd services and their logs. It can quickly browse service status and logs,\n and start/stop/restart/reload services."
+   ]
+  ],
+  "filename": "rgwood/systemctl-tui/releases/download/v0.7.0/systemctl-tui_0.7.0-1_amd64.deb",
+  "id": "systemctl-tui",
+  "md5": "190bb07032f0073509ffe857355317d2",
+  "package": "systemctl-tui",
+  "sha1": "666bec09fb27f0c28441fee61449f3019fcd89df",
+  "sha256": "f59f08d855c89b138c6a657b16c8520e454cea2922b77dc8f5c09281c4a4c1c5",
+  "size": 1457152,
+  "tag": "v0.7.0",
+  "verified": true,
+  "version": "0.7.0-1"
+ },
+ "https://github.com/rgwood/systemctl-tui/releases/download/v0.8.0/systemctl-tui_0.8.0-1_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "systemctl-tui"
+   ],
+   [
+    "Version",
+    "0.8.0-1"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Homepage",
+    "https://github.com/rgwood/systemctl-tui"
+   ],
+   [
+    "Section",
+    "admin"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Maintainer",
+    "Reilly Wood"
+   ],
+   [
+    "Installed-Size",
+    "5184"
+   ],
+   [
+    "Depends",
+    ""
+   ],
+   [
+    "Description",
+    "A simple TUI for interacting with systemd services and their logs\n systemctl-tui is a fast, simple terminal user interface for interacting with\n systemd services and their logs. It can quickly browse service status and logs,\n and start/stop/restart/reload services."
+   ]
+  ],
+  "filename": "rgwood/systemctl-tui/releases/download/v0.8.0/systemctl-tui_0.8.0-1_amd64.deb",
+  "id": "systemctl-tui",
+  "md5": "24a6896bc84f0122f83dcb8aecd83781",
+  "package": "systemctl-tui",
+  "sha1": "c0dc95ffcb72ba3510e667613d25aa98def27723",
+  "sha256": "ac5de860f054748fd6441884857d237630e413a711b7b99a21d6bf84ca653fa8",
+  "size": 1477696,
+  "tag": "v0.8.0",
+  "verified": true,
+  "version": "0.8.0-1"
+ },
+ "https://github.com/winboat-org/winboat/releases/download/v0.9.1/winboat-0.9.1-amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "winboat"
+   ],
+   [
+    "Version",
+    "0.9.1"
+   ],
+   [
+    "License",
+    "unknown"
+   ],
+   [
+    "Vendor",
+    "TibixDev <staff@winboat.app>"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "TibixDev <staff@winboat.app>"
+   ],
+   [
+    "Installed-Size",
+    "381131"
+   ],
+   [
+    "Depends",
+    "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0"
+   ],
+   [
+    "Recommends",
+    "libappindicator3-1"
+   ],
+   [
+    "Section",
+    "default"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://github.com/TibixDev/winboat#readme"
+   ],
+   [
+    "Description",
+    "\n  Windows for Penguins"
+   ]
+  ],
+  "filename": "winboat-org/winboat/releases/download/v0.9.1/winboat-0.9.1-amd64.deb",
+  "id": "winboat",
+  "md5": "e3c3e5a61ace8e8561d939c6fa7cf647",
+  "package": "winboat",
+  "sha1": "75ef3ec70b62f3c506ca0429320f5dce36d390fe",
+  "sha256": "455d85c7d4bdfcfb2c297eb21a9f622635d3a8bc90487afd8d964c8169a63d14",
+  "size": 127296484,
+  "tag": "v0.9.1",
+  "verified": true,
+  "version": "0.9.1"
+ },
+ "https://github.com/winboat-org/winboat/releases/download/v0.9.2/winboat-0.9.2-amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "winboat"
+   ],
+   [
+    "Version",
+    "0.9.2"
+   ],
+   [
+    "License",
+    "unknown"
+   ],
+   [
+    "Vendor",
+    "TibixDev <staff@winboat.app>"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "TibixDev <staff@winboat.app>"
+   ],
+   [
+    "Installed-Size",
+    "381131"
+   ],
+   [
+    "Depends",
+    "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0"
+   ],
+   [
+    "Recommends",
+    "libappindicator3-1"
+   ],
+   [
+    "Section",
+    "default"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://github.com/TibixDev/winboat#readme"
+   ],
+   [
+    "Description",
+    "\n  Windows for Penguins"
+   ]
+  ],
+  "filename": "winboat-org/winboat/releases/download/v0.9.2/winboat-0.9.2-amd64.deb",
+  "id": "winboat",
+  "md5": "cebe38a7754bea39610a92548c37ca58",
+  "package": "winboat",
+  "sha1": "0192e2589905095524c65d6f6f3854426c84e654",
+  "sha256": "c01bfbabef6c1c57895dfb3165d4ca7c6912d2f63c67f61b2c2dd3e69449f0ba",
+  "size": 127296376,
+  "tag": "v0.9.2",
+  "verified": true,
+  "version": "0.9.2"
+ }
+}
