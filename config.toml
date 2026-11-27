@@ -1,0 +1,238 @@
+# Configuration of the dev-jam external apt repository.
+# Read by scripts/github-apt-index.py. Each [[package]] is one deb package taken
+# from the GitHub releases of `repo`:
+#   id          unique name; also the expected Package field unless `package` is set
+#   component   one of repository.components
+#   repo        GitHub owner/name
+#   asset       Python regex for the release asset (one asset per release is used)
+#   package     optional: expected Package field (string or list)
+#   prerelease  optional: also use pre-releases (default false)
+#   keep        optional: versions kept in the index (default repository.keep)
+# Assets without a published SHA-256 (asset digest or SHA256SUMS file) are skipped.
+
+[repository]
+suite = "trixie"
+components = ["apps", "artcraft"]
+architectures = ["amd64"]
+origin = "dev-jam external"
+label = "dev-jam external"
+description = "Index of upstream .deb releases on GitHub (debs are fetched from github.com)"
+keep = 2
+publish_files = ["dev-jam-external.asc", "dev-jam-external.sources"]
+
+# --- apps ---
+
+[[package]]
+# Only the trixie build; the release has debs for several suites
+id = "clementine"
+component = "apps"
+repo = "clementine-player/Clementine"
+asset = '^clementine_[0-9][^_]*\.trixie_amd64\.deb$'
+
+[[package]]
+# Not the -polyfilled build (same package and version, built for old glibc)
+id = "fastfetch"
+component = "apps"
+repo = "fastfetch-cli/fastfetch"
+asset = '^fastfetch-linux-amd64\.deb$'
+
+[[package]]
+# FreeTube only publishes pre-releases (beta)
+id = "freetube"
+component = "apps"
+repo = "FreeTubeApp/FreeTube"
+asset = '^freetube_[0-9][0-9A-Za-z._]*_amd64\.deb$'
+prerelease = true
+
+[[package]]
+id = "geteduroam-cli"
+component = "apps"
+repo = "geteduroam/linux-app"
+asset = '^geteduroam-cli_linux_amd64\.deb$'
+
+[[package]]
+id = "geteduroam-gui"
+component = "apps"
+repo = "geteduroam/linux-app"
+asset = '^geteduroam-gui_linux_amd64\.deb$'
+
+[[package]]
+id = "jan"
+component = "apps"
+repo = "janhq/jan"
+asset = '^Jan_[0-9][^_]*_amd64\.deb$'
+package = ["jan", "Jan"]
+
+[[package]]
+id = "marktext"
+component = "apps"
+repo = "marktext/marktext"
+asset = '^marktext-linux-[0-9][^-]*\.deb$'
+
+[[package]]
+id = "modulejail"
+component = "apps"
+repo = "jnuyens/modulejail"
+asset = '^modulejail_[0-9][^_]*_all\.deb$'
+
+[[package]]
+id = "navidrome"
+component = "apps"
+repo = "navidrome/navidrome"
+asset = '^navidrome_[0-9][^_]*_linux_amd64\.deb$'
+
+[[package]]
+id = "pipeweaver"
+component = "apps"
+repo = "pipeweaver/pipeweaver"
+asset = '^pipeweaver_[0-9][^_]*_amd64\.deb$'
+
+[[package]]
+id = "rescuezilla"
+component = "apps"
+repo = "rescuezilla/rescuezilla"
+asset = '^rescuezilla_[0-9][^_]*_(amd64|all)\.deb$'
+
+[[package]]
+id = "systemctl-tui"
+component = "apps"
+repo = "rgwood/systemctl-tui"
+asset = '^systemctl-tui_[0-9][^_]*_amd64\.deb$'
+
+[[package]]
+id = "systemd-manager-tui"
+component = "apps"
+repo = "matheus-git/systemd-manager-tui"
+asset = '^systemd-manager-tui_[0-9][^_]*_amd64\.deb$'
+
+[[package]]
+# Only the STRICT build; it has the same Version as the normal build
+id = "tartube"
+component = "apps"
+repo = "axcore/tartube"
+asset = '(?i)^python3-tartube_[0-9].*-strict\.deb$'
+package = "python3-tartube"
+
+[[package]]
+id = "winboat"
+component = "apps"
+repo = "winboat-org/winboat"
+asset = '^winboat-[0-9][^-]*-amd64\.deb$'
+
+[[package]]
+id = "windows95"
+component = "apps"
+repo = "felixrieseberg/windows95"
+asset = '^windows95_[0-9][^_]*_amd64\.deb$'
+
+[[package]]
+id = "yserver"
+component = "apps"
+repo = "joske/yserver"
+asset = '^yserver_[0-9][^_]*_amd64\.deb$'
+
+# --- artcraft (while getartcraft.com/apt is unusable) ---
+
+[[package]]
+id = "artcraft-launcher"
+component = "artcraft"
+repo = "storytold/craft-launcher"
+asset = '^artcraft-launcher-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+
+[[package]]
+id = "photocraft"
+component = "artcraft"
+repo = "storytold/photocraft"
+asset = '^photocraft-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+
+[[package]]
+id = "vectorcraft"
+component = "artcraft"
+repo = "storytold/vectorcraft"
+asset = '^vectorcraft-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+
+[[package]]
+id = "filmcraft"
+component = "artcraft"
+repo = "storytold/filmcraft"
+asset = '^filmcraft-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+
+[[package]]
+id = "lightcraft"
+component = "artcraft"
+repo = "storytold/lightcraft"
+asset = '^lightcraft-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+
+[[package]]
+# pdfcraft was called printcraft before
+id = "pdfcraft"
+component = "artcraft"
+repo = "storytold/pdfcraft"
+asset = '^pdfcraft-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+package = ["pdfcraft", "printcraft"]
+
+[[package]]
+id = "effectcraft"
+component = "artcraft"
+repo = "storytold/effectcraft"
+asset = '^effectcraft-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+
+[[package]]
+id = "designcraft"
+component = "artcraft"
+repo = "storytold/designcraft"
+asset = '^designcraft-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+
+[[package]]
+id = "figcraft"
+component = "artcraft"
+repo = "storytold/figcraft"
+asset = '^figcraft-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+
+[[package]]
+id = "wordcraft"
+component = "artcraft"
+repo = "storytold/wordcraft"
+asset = '^wordcraft-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+
+[[package]]
+id = "soundcraft"
+component = "artcraft"
+repo = "storytold/soundcraft"
+asset = '^soundcraft-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+
+[[package]]
+id = "deckcraft"
+component = "artcraft"
+repo = "storytold/deckcraft"
+asset = '^deckcraft-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+
+[[package]]
+id = "cadcraft"
+component = "artcraft"
+repo = "storytold/cadcraft"
+asset = '^cadcraft-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+
+[[package]]
+id = "gridcraft"
+component = "artcraft"
+repo = "storytold/gridcraft"
+asset = '^gridcraft-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+
+[[package]]
+id = "texturecraft"
+component = "artcraft"
+repo = "storytold/texturecraft"
+asset = '^texturecraft-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+
+[[package]]
+id = "materialcraft"
+component = "artcraft"
+repo = "storytold/materialcraft"
+asset = '^materialcraft-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'
+
+[[package]]
+id = "craft-anything"
+component = "artcraft"
+repo = "storytold/craft-anything"
+asset = '^craft-anything-[0-9][0-9A-Za-z.+~-]*-linux-x86_64\.deb$'

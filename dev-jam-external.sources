@@ -1,0 +1,10 @@
+# dev-jam external: index of upstream .deb releases on GitHub.
+# Indexes come from dev-jam.github.io, the debs from github.com (apt mirror+).
+# Install devjam-archive-keyring for the key, or put dev-jam-external.asc in
+# /usr/share/keyrings yourself.
+Types: deb
+URIs: mirror+https://dev-jam.github.io/debian-external/mirrors.txt
+Suites: trixie
+Components: apps artcraft
+Architectures: amd64
+Signed-By: /usr/share/keyrings/dev-jam-external.asc
