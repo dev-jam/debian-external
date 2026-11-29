@@ -943,65 +943,6 @@
   "verified": true,
   "version": "0.21.0-1"
  },
- "https://github.com/storytold/gridcraft/releases/download/v0.19.0/gridcraft-0.19.0-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "gridcraft"
-   ],
-   [
-    "Version",
-    "0.19.0-1"
-   ],
-   [
-    "Section",
-    "misc"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "GridCraft maintainers <gridcraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "108642"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/gridcraft"
-   ],
-   [
-    "Description",
-    "Open-source, native spreadsheet that works the way Excel users expect.\n Opens and saves .xlsx workbooks and CSV/TSV files; hundreds of worksheet\n functions; formatting, sorting, filtering and charts.\n Includes gridcraft-cli, a headless evaluator, converter and command runner."
-   ]
-  ],
-  "filename": "storytold/gridcraft/releases/download/v0.19.0/gridcraft-0.19.0-linux-x86_64.deb",
-  "id": "gridcraft",
-  "md5": "718ee7484b67291868799dd4b82ba5fd",
-  "package": "gridcraft",
-  "sha1": "991198f6f812f09cbe2f501f557e0c96cb3343ff",
-  "sha256": "625f54efb46e9a0693a51b27059ee177501f80cffa12a5edbc470ca2bc58abba",
-  "size": 53632162,
-  "tag": "v0.19.0",
-  "verified": true,
-  "version": "0.19.0-1"
- },
  "https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-0.19.1-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -1060,6 +1001,65 @@
   "tag": "v0.19.1",
   "verified": true,
   "version": "0.19.1-1"
+ },
+ "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "gridcraft"
+   ],
+   [
+    "Version",
+    "0.20.0-1"
+   ],
+   [
+    "Section",
+    "misc"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "GridCraft maintainers <gridcraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "134104"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/gridcraft"
+   ],
+   [
+    "Description",
+    "Open-source, native spreadsheet that works the way Excel users expect.\n Opens and saves .xlsx workbooks and CSV/TSV files; hundreds of worksheet\n functions; formatting, sorting, filtering and charts.\n Includes gridcraft-cli, a headless evaluator, converter and command runner."
+   ]
+  ],
+  "filename": "storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-x86_64.deb",
+  "id": "gridcraft",
+  "md5": "27955bdc7d416acaa4ea67047d6e09f4",
+  "package": "gridcraft",
+  "sha1": "22668e791a1526e8ffb7e9c4f680d6f8e984492d",
+  "sha256": "d1ef4643993a770c53bb9b884550dd991c79ba7e8f41174750b8769c6c062958",
+  "size": 64781604,
+  "tag": "v0.20.0",
+  "verified": true,
+  "version": "0.20.0-1"
  },
  "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.deb": {
   "architecture": "amd64",
