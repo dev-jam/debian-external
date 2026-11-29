@@ -235,65 +235,6 @@
   "verified": true,
   "version": "0.6.1-1"
  },
- "https://github.com/storytold/craft-launcher/releases/download/v0.20.3/artcraft-launcher-0.20.3-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "artcraft-launcher"
-   ],
-   [
-    "Version",
-    "0.20.3-1"
-   ],
-   [
-    "Section",
-    "utils"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "38389"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://github.com/storytold/craft-launcher"
-   ],
-   [
-    "Description",
-    "Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray."
-   ]
-  ],
-  "filename": "storytold/craft-launcher/releases/download/v0.20.3/artcraft-launcher-0.20.3-linux-x86_64.deb",
-  "id": "artcraft-launcher",
-  "md5": "b553d44c61619bf093235172d102ba3d",
-  "package": "artcraft-launcher",
-  "sha1": "fa3e865ebef1e5bdfc077f2c07926cea499af58a",
-  "sha256": "9eff43c8b2fb02d32ae6c64ac5cd49748df5d55c97b78f850bbefce685b186ed",
-  "size": 18718958,
-  "tag": "v0.20.3",
-  "verified": true,
-  "version": "0.20.3-1"
- },
  "https://github.com/storytold/craft-launcher/releases/download/v0.20.4/artcraft-launcher-0.20.4-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -352,6 +293,65 @@
   "tag": "v0.20.4",
   "verified": true,
   "version": "0.20.4-1"
+ },
+ "https://github.com/storytold/craft-launcher/releases/download/v0.20.5/artcraft-launcher-0.20.5-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "artcraft-launcher"
+   ],
+   [
+    "Version",
+    "0.20.5-1"
+   ],
+   [
+    "Section",
+    "utils"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "55010"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://github.com/storytold/craft-launcher"
+   ],
+   [
+    "Description",
+    "Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray."
+   ]
+  ],
+  "filename": "storytold/craft-launcher/releases/download/v0.20.5/artcraft-launcher-0.20.5-linux-x86_64.deb",
+  "id": "artcraft-launcher",
+  "md5": "35313889dbbefd7b9cfff9c1f82fdfe6",
+  "package": "artcraft-launcher",
+  "sha1": "79d3b2e402691fa843ed2271ecc86ebfaad11ae6",
+  "sha256": "62f107ac1eb507ebee31043f9a713398bd8fe1688bd7119c9942d18c7ab395c2",
+  "size": 25705892,
+  "tag": "v0.20.5",
+  "verified": true,
+  "version": "0.20.5-1"
  },
  "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.deb": {
   "architecture": "amd64",
@@ -589,65 +589,6 @@
   "verified": true,
   "version": "0.22.0-1"
  },
- "https://github.com/storytold/effectcraft/releases/download/v0.24.1/effectcraft-0.24.1-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "effectcraft"
-   ],
-   [
-    "Version",
-    "0.24.1-1"
-   ],
-   [
-    "Section",
-    "graphics"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "EffectCraft maintainers <effectcraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "197571"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64"
-   ],
-   [
-    "Recommends",
-    "libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/effectcraft"
-   ],
-   [
-    "Description",
-    "Open-source motion graphics and visual effects compositor.\n Layers with keyframes and a graph editor, masks and shapes, text animators,\n expressions, 3D cameras and lights, over 300 effects and a render queue\n (H.264, HEVC, AV1, ProRes, WebM, image sequences); GPU compositing (wgpu).\n Includes effectcraft-cli, a headless renderer, command runner and MCP server."
-   ]
-  ],
-  "filename": "storytold/effectcraft/releases/download/v0.24.1/effectcraft-0.24.1-linux-x86_64.deb",
-  "id": "effectcraft",
-  "md5": "9c58871131a46029e40e96fc6b71d0c6",
-  "package": "effectcraft",
-  "sha1": "7ad09a2a9e46307c30926c0209d1f31e2be829e6",
-  "sha256": "731f1e37aa872c35a6accfab9fa98a16674db5f9a588eb68804e006a442fbd59",
-  "size": 83726180,
-  "tag": "v0.24.1",
-  "verified": true,
-  "version": "0.24.1-1"
- },
  "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -706,6 +647,65 @@
   "tag": "v0.25.1",
   "verified": true,
   "version": "0.25.1-1"
+ },
+ "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "effectcraft"
+   ],
+   [
+    "Version",
+    "0.26.0-1"
+   ],
+   [
+    "Section",
+    "graphics"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "EffectCraft maintainers <effectcraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "241822"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64"
+   ],
+   [
+    "Recommends",
+    "libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/effectcraft"
+   ],
+   [
+    "Description",
+    "Open-source motion graphics and visual effects compositor.\n Layers with keyframes and a graph editor, masks and shapes, text animators,\n expressions, 3D cameras and lights, over 300 effects and a render queue\n (H.264, HEVC, AV1, ProRes, WebM, image sequences); GPU compositing (wgpu).\n Includes effectcraft-cli, a headless renderer, command runner and MCP server."
+   ]
+  ],
+  "filename": "storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.deb",
+  "id": "effectcraft",
+  "md5": "8c5899d1585979a03656aaef4fea8ece",
+  "package": "effectcraft",
+  "sha1": "6f300f7590ecaf822c0607701e579e9f5352e263",
+  "sha256": "b14ea7e47d32d7445e0d107373528b619c49bccf3a9715e400b6f5632b5ee0d5",
+  "size": 103839392,
+  "tag": "v0.26.0",
+  "verified": true,
+  "version": "0.26.0-1"
  },
  "https://github.com/storytold/figcraft/releases/download/v0.18.0/figcraft-0.18.0-linux-x86_64.deb": {
   "architecture": "amd64",
@@ -1533,65 +1533,6 @@
   "verified": true,
   "version": "0.23.1-1"
  },
- "https://github.com/storytold/soundcraft/releases/download/v0.20.0/soundcraft-0.20.0-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "soundcraft"
-   ],
-   [
-    "Version",
-    "0.20.0-1"
-   ],
-   [
-    "Section",
-    "sound"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "SoundCraft maintainers <soundcraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "50034"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libasound2 | libasound2t64, libxkbcommon0, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, pipewire-alsa | pulseaudio"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/soundcraft"
-   ],
-   [
-    "Description",
-    "Open-source, native digital audio workstation. Record, edit and mix\n multitrack audio and MIDI in Edit and Mix windows; built-in EQ, dynamics,\n reverb, delay and instruments; imports WAV, AIFF, FLAC, MP3 and MIDI.\n Includes soundcraft-cli, a headless editor, bounce tool and MCP server."
-   ]
-  ],
-  "filename": "storytold/soundcraft/releases/download/v0.20.0/soundcraft-0.20.0-linux-x86_64.deb",
-  "id": "soundcraft",
-  "md5": "8ef6cb197def84e297c5b7f07a97358e",
-  "package": "soundcraft",
-  "sha1": "150a6255aad7267d2f58f8447966ba81905cbf22",
-  "sha256": "ab0f48700d99daf798bf25281d5324943e39abf54d841da0445fe923e4c8aac9",
-  "size": 21664384,
-  "tag": "v0.20.0",
-  "verified": true,
-  "version": "0.20.0-1"
- },
  "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -1650,6 +1591,65 @@
   "tag": "v0.20.1",
   "verified": true,
   "version": "0.20.1-1"
+ },
+ "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "soundcraft"
+   ],
+   [
+    "Version",
+    "0.21.0-1"
+   ],
+   [
+    "Section",
+    "sound"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "SoundCraft maintainers <soundcraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "70332"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libasound2 | libasound2t64, libxkbcommon0, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal, pipewire-alsa | pulseaudio"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/soundcraft"
+   ],
+   [
+    "Description",
+    "Open-source, native digital audio workstation. Record, edit and mix\n multitrack audio and MIDI in Edit and Mix windows; built-in EQ, dynamics,\n reverb, delay and instruments; imports WAV, AIFF, FLAC, MP3 and MIDI.\n Includes soundcraft-cli, a headless editor, bounce tool and MCP server."
+   ]
+  ],
+  "filename": "storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-x86_64.deb",
+  "id": "soundcraft",
+  "md5": "1d1c022ba337ed143fd3641f16a53409",
+  "package": "soundcraft",
+  "sha1": "e927656cdc22dbaa1f70a953ced60a6b7b02546e",
+  "sha256": "8e568993a46d357abe7f943f8584d239484828f070eb2dbc6ebc2f1d9f6c750e",
+  "size": 30326376,
+  "tag": "v0.21.0",
+  "verified": true,
+  "version": "0.21.0-1"
  },
  "https://github.com/storytold/texturecraft/releases/download/v0.6.0/texturecraft-0.6.0-linux-x86_64.deb": {
   "architecture": "amd64",
