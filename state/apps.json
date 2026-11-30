@@ -251,61 +251,6 @@
   "verified": true,
   "version": "2.5.253-1"
  },
- "https://github.com/clementine-player/Clementine/releases/download/1.4.6/clementine_1.4.6.trixie_amd64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "clementine"
-   ],
-   [
-    "Version",
-    "1.4.6~trixie"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "David Sansome <me@davidsansome.com>"
-   ],
-   [
-    "Installed-Size",
-    "23770"
-   ],
-   [
-    "Depends",
-    "libasound2t64 (>= 1.0.16), libc6 (>= 2.38), libcdio19t64 (>= 2.1.0), libchromaprint1 (>= 1.3.2), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 4.0), libgl1, libglib2.0-0t64 (>= 2.80.0), libgpod4t64 (>= 0.6.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.8.0), libmtp9t64 (>= 1.1.0), libprotobuf32t64 (>= 3.21.12), libpulse0 (>= 0.99.1), libqt6concurrent6 (>= 6.1.2), libqt6core5compat6 (>= 6.6.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6network6 (>= 6.8.2), libqt6openglwidgets6 (>= 6.1.2), libqt6sql6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libqt6xml6 (>= 6.6.0), libsqlite3-0 (>= 3.6.11), libstdc++6 (>= 13.1), libtag2 (>= 2.0), libx11-6, zlib1g (>= 1:1.1.4), libqt6sql6-sqlite, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-ugly, gstreamer1.0-alsa, gstreamer1.0-pulseaudio, libprojectm-data | projectm-data"
-   ],
-   [
-    "Section",
-    "sound"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Homepage",
-    "http://www.clementine-player.org/"
-   ],
-   [
-    "Description",
-    "Modern music player and library organiser inspired by Amarok 1.4\n Clementine focuses on a fast and easy-to-use interface for searching and\n playing your music.\n .\n Features include:\n   * Search and play your local music library\n   * Listen to internet radio from Last.fm, SomaFM, IntergalacticFM, Magnatune,\n     Jamendo and Icecast\n   * Create smart playlists and dynamic playlists\n   * Tabbed playlists, import and export M3U, XSPF, PLS, ASX and CUE\n   * Visualisations from projectM\n   * Lyrics and artist biographies and photos\n   * Transcode music into MP3, Ogg Vorbis, Ogg Speex, FLAC or AAC\n   * Edit tags on MP3 and OGG files, organise your music\n   * Download missing album cover art from Last.fm\n   * Cross-platform - works on Windows, Mac OS X and Linux\n   * Native desktop notifications on Linux (libnotify) and Mac OS X (Growl)\n   * Remote control using a Wii Remote, MPRIS or the command-line\n   * Copy music to your iPod, iPhone, MTP or mass-storage USB player\n   * Queue manager"
-   ]
-  ],
-  "filename": "clementine-player/Clementine/releases/download/1.4.6/clementine_1.4.6.trixie_amd64.deb",
-  "id": "clementine",
-  "md5": "4a7e299697f034a7c63fc02aaaaafa54",
-  "package": "clementine",
-  "sha1": "c035579869c8c81c18a90f48050cae0a2f728d42",
-  "sha256": "db0f5664d80bd20b78dd4ed8320f71e0bac317af472a0cbaa4b8478caf0a1dcb",
-  "size": 6046568,
-  "tag": "1.4.6",
-  "verified": true,
-  "version": "1.4.6~trixie"
- },
  "https://github.com/clementine-player/Clementine/releases/download/1.4.7/clementine_1.4.7.trixie_amd64.deb": {
   "architecture": "amd64",
   "control": [
@@ -360,6 +305,61 @@
   "tag": "1.4.7",
   "verified": true,
   "version": "1.4.7~trixie"
+ },
+ "https://github.com/clementine-player/Clementine/releases/download/1.4.8/clementine_1.4.8.trixie_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "clementine"
+   ],
+   [
+    "Version",
+    "1.4.8~trixie"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "David Sansome <me@davidsansome.com>"
+   ],
+   [
+    "Installed-Size",
+    "25414"
+   ],
+   [
+    "Depends",
+    "libasound2t64 (>= 1.0.16), libc6 (>= 2.38), libcdio19t64 (>= 2.1.0), libchromaprint1 (>= 1.3.2), libcurl4t64 (>= 7.16.2), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 4.0), libgl1, libglib2.0-0t64 (>= 2.80.0), libgpod4t64 (>= 0.6.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.8.0), libmtp9t64 (>= 1.1.0), libprotobuf32t64 (>= 3.21.12), libpulse0 (>= 0.99.1), libqt6concurrent6 (>= 6.1.2), libqt6core5compat6 (>= 6.6.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6network6 (>= 6.8.2), libqt6openglwidgets6 (>= 6.1.2), libqt6sql6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libqt6xml6 (>= 6.6.0), libsqlite3-0 (>= 3.6.11), libstdc++6 (>= 14), libtag2 (>= 2.0), libx11-6, zlib1g (>= 1:1.1.4), libqt6sql6-sqlite, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-ugly, gstreamer1.0-alsa, gstreamer1.0-pulseaudio, libprojectm-data | projectm-data"
+   ],
+   [
+    "Section",
+    "sound"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "http://www.clementine-player.org/"
+   ],
+   [
+    "Description",
+    "Modern music player and library organiser inspired by Amarok 1.4\n Clementine focuses on a fast and easy-to-use interface for searching and\n playing your music.\n .\n Features include:\n   * Search and play your local music library\n   * Listen to internet radio from Last.fm, SomaFM, IntergalacticFM, Magnatune,\n     Jamendo and Icecast\n   * Create smart playlists and dynamic playlists\n   * Tabbed playlists, import and export M3U, XSPF, PLS, ASX and CUE\n   * Visualisations from projectM\n   * Lyrics and artist biographies and photos\n   * Transcode music into MP3, Ogg Vorbis, Ogg Speex, FLAC or AAC\n   * Edit tags on MP3 and OGG files, organise your music\n   * Download missing album cover art from Last.fm\n   * Cross-platform - works on Windows, Mac OS X and Linux\n   * Native desktop notifications on Linux (libnotify) and Mac OS X (Growl)\n   * Remote control using a Wii Remote, MPRIS or the command-line\n   * Copy music to your iPod, iPhone, MTP or mass-storage USB player\n   * Queue manager"
+   ]
+  ],
+  "filename": "clementine-player/Clementine/releases/download/1.4.8/clementine_1.4.8.trixie_amd64.deb",
+  "id": "clementine",
+  "md5": "46d52daa0ba46e81e1451c7526d3118c",
+  "package": "clementine",
+  "sha1": "0251f374340f893d947f387e345b79564122d058",
+  "sha256": "704e3ae2465ef5a44d8b652e31da243aa6ce7c1f41499c225ed7480d04ca02b5",
+  "size": 6632852,
+  "tag": "1.4.8",
+  "verified": true,
+  "version": "1.4.8~trixie"
  },
  "https://github.com/fastfetch-cli/fastfetch/releases/download/2.71.0/fastfetch-linux-amd64.deb": {
   "architecture": "amd64",
