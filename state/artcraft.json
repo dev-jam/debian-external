@@ -1297,65 +1297,6 @@
   "verified": true,
   "version": "0.4.1-1"
  },
- "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "pdfcraft"
-   ],
-   [
-    "Version",
-    "0.22.0-1"
-   ],
-   [
-    "Section",
-    "graphics"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "PdfCraft maintainers <pdfcraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "263584"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/pdfcraft"
-   ],
-   [
-    "Description",
-    "Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server."
-   ]
-  ],
-  "filename": "storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-linux-x86_64.deb",
-  "id": "pdfcraft",
-  "md5": "2140646b59023fa41f8e9a8d60c62adc",
-  "package": "pdfcraft",
-  "sha1": "add80c02868388d2dc3459e79d48b3473fbf1c9d",
-  "sha256": "a7e0e781e55adc633b68b417ec9860115ccaa2cc636588f183ae03e66a5edcdb",
-  "size": 132710802,
-  "tag": "v0.22.0",
-  "verified": true,
-  "version": "0.22.0-1"
- },
  "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -1414,6 +1355,65 @@
   "tag": "v0.23.0",
   "verified": true,
   "version": "0.23.0-1"
+ },
+ "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "pdfcraft"
+   ],
+   [
+    "Version",
+    "0.23.1-1"
+   ],
+   [
+    "Section",
+    "graphics"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "PdfCraft maintainers <pdfcraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "344266"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/pdfcraft"
+   ],
+   [
+    "Description",
+    "Open-source, native PDF workbench: read, comment, fill and sign forms,\n organize, combine, split, edit, redact, protect and export PDFs.\n Includes pdfcraft-cli, a headless command runner and opt-in MCP server."
+   ]
+  ],
+  "filename": "storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.deb",
+  "id": "pdfcraft",
+  "md5": "4566c68bfe0fa80f82c6a799e55cfe85",
+  "package": "pdfcraft",
+  "sha1": "7712e988832547b36493c8495a2f45dbde74ebe1",
+  "sha256": "3244bccf699ed7aef32fb80af7e4b5d6731fe54e5822a5d5bef8d416367a7223",
+  "size": 164338384,
+  "tag": "v0.23.1",
+  "verified": true,
+  "version": "0.23.1-1"
  },
  "https://github.com/storytold/photocraft/releases/download/v0.23.0/photocraft-0.23.0-linux-x86_64.deb": {
   "architecture": "amd64",
