@@ -1139,73 +1139,6 @@
   "verified": true,
   "version": "1.9.0-1"
  },
- "https://github.com/marktext/marktext/releases/download/v0.22.0/marktext-linux-0.22.0.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "marktext"
-   ],
-   [
-    "Version",
-    "0.22.0"
-   ],
-   [
-    "License",
-    "unknown"
-   ],
-   [
-    "Vendor",
-    "MarkText Contributors"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "MarkText Contributors"
-   ],
-   [
-    "Installed-Size",
-    "450706"
-   ],
-   [
-    "Depends",
-    "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0"
-   ],
-   [
-    "Recommends",
-    "libappindicator3-1"
-   ],
-   [
-    "Section",
-    "default"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Homepage",
-    "https://github.com/marktext/marktext"
-   ],
-   [
-    "Description",
-    "\n  A simple and elegant open-source markdown editor that focused on speed and usability."
-   ]
-  ],
-  "filename": "marktext/marktext/releases/download/v0.22.0/marktext-linux-0.22.0.deb",
-  "id": "marktext",
-  "md5": "96e2c3a3fed2a73dda53675840863f1f",
-  "package": "marktext",
-  "sha1": "eeeba7eedf40375191b2cd1751b94a3ecc554c7c",
-  "sha256": "000f4c9ab1a65691a782aeab145b8d228a3e4f3be330962464cbfe39cd5c861d",
-  "size": 126675616,
-  "tag": "v0.22.0",
-  "verified": true,
-  "version": "0.22.0"
- },
  "https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-linux-0.23.0.deb": {
   "architecture": "amd64",
   "control": [
@@ -1272,6 +1205,73 @@
   "tag": "v0.23.0",
   "verified": true,
   "version": "0.23.0"
+ },
+ "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-0.24.0.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "marktext"
+   ],
+   [
+    "Version",
+    "0.24.0"
+   ],
+   [
+    "License",
+    "unknown"
+   ],
+   [
+    "Vendor",
+    "MarkText Contributors"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "MarkText Contributors"
+   ],
+   [
+    "Installed-Size",
+    "456957"
+   ],
+   [
+    "Depends",
+    "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libasound2t64 | libasound2, libgbm1"
+   ],
+   [
+    "Recommends",
+    "libappindicator3-1"
+   ],
+   [
+    "Section",
+    "default"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://github.com/marktext/marktext"
+   ],
+   [
+    "Description",
+    "\n  A simple and elegant open-source markdown editor that focused on speed and usability."
+   ]
+  ],
+  "filename": "marktext/marktext/releases/download/v0.24.0/marktext-linux-0.24.0.deb",
+  "id": "marktext",
+  "md5": "dc584985c7472f53956411cbc7be424a",
+  "package": "marktext",
+  "sha1": "f770e2a884c49866684d48b89dc4600e920fbadf",
+  "sha256": "3c668b582bc5f18686bf9b47879f3b3e93a41c5e154fb35e00ac85c4c68137ed",
+  "size": 139357244,
+  "tag": "v0.24.0",
+  "verified": true,
+  "version": "0.24.0"
  },
  "https://github.com/matheus-git/systemd-manager-tui/releases/download/v1.2.5/systemd-manager-tui_1.2.5_amd64.deb": {
   "architecture": "amd64",
