@@ -707,65 +707,6 @@
   "verified": true,
   "version": "0.26.0-1"
  },
- "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "figcraft"
-   ],
-   [
-    "Version",
-    "0.18.1-1"
-   ],
-   [
-    "Section",
-    "graphics"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "FigCraft maintainers <figcraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "212840"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/figcraft"
-   ],
-   [
-    "Description",
-    "Open-source, native interface design and prototyping tool.\n Frames, vector shapes and text on an infinite canvas; auto layout and\n constraints; components, variants, styles and variables; interactive\n prototypes with a presentation mode; SVG and PNG export; GPU rendering (wgpu)."
-   ]
-  ],
-  "filename": "storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.deb",
-  "id": "figcraft",
-  "md5": "db47a702c9d68e51b20c2a7cd886cac2",
-  "package": "figcraft",
-  "sha1": "cb0a7b8a3d4aa683f9bdf87b8e0da14e71d7fbab",
-  "sha256": "ed9abee9a02cf8ce1feb1a1de10e5c04148c4d1f7b9128080d7fe6cdb1f0efb4",
-  "size": 103654584,
-  "tag": "v0.18.1",
-  "verified": true,
-  "version": "0.18.1-1"
- },
  "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -824,6 +765,65 @@
   "tag": "v0.19.0",
   "verified": true,
   "version": "0.19.0-1"
+ },
+ "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "figcraft"
+   ],
+   [
+    "Version",
+    "0.20.0-1"
+   ],
+   [
+    "Section",
+    "graphics"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "FigCraft maintainers <figcraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "270132"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/figcraft"
+   ],
+   [
+    "Description",
+    "Open-source, native interface design and prototyping tool.\n Frames, vector shapes and text on an infinite canvas; auto layout and\n constraints; components, variants, styles and variables; interactive\n prototypes with a presentation mode; SVG and PNG export; GPU rendering (wgpu)."
+   ]
+  ],
+  "filename": "storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-linux-x86_64.deb",
+  "id": "figcraft",
+  "md5": "330f72129f93617d6afcd1d581ac68e4",
+  "package": "figcraft",
+  "sha1": "c8cbb283c2da0c652ded2e1f69dc72a359e6fc2d",
+  "sha256": "f828022e813801f990fc06b57f1392bb4cb12b0aeb11ba9a009c2be885701a98",
+  "size": 128617270,
+  "tag": "v0.20.0",
+  "verified": true,
+  "version": "0.20.0-1"
  },
  "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.deb": {
   "architecture": "amd64",
@@ -1651,65 +1651,6 @@
   "verified": true,
   "version": "0.21.0-1"
  },
- "https://github.com/storytold/texturecraft/releases/download/v0.6.0/texturecraft-0.6.0-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "texturecraft"
-   ],
-   [
-    "Version",
-    "0.6.0-1"
-   ],
-   [
-    "Section",
-    "graphics"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "TextureCraft maintainers <texturecraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "81942"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/texturecraft"
-   ],
-   [
-    "Description",
-    "Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner."
-   ]
-  ],
-  "filename": "storytold/texturecraft/releases/download/v0.6.0/texturecraft-0.6.0-linux-x86_64.deb",
-  "id": "texturecraft",
-  "md5": "f1936d17734a66fbc0ce74e91d65b3bd",
-  "package": "texturecraft",
-  "sha1": "a1f0aa5c7471fa299cf6c2f28abc7004bc1c2a3a",
-  "sha256": "da914c70b9bf2d7759108b9cda88a4164c02db61ef5a5f051e4f631ab59c805d",
-  "size": 43772612,
-  "tag": "v0.6.0",
-  "verified": true,
-  "version": "0.6.0-1"
- },
  "https://github.com/storytold/texturecraft/releases/download/v0.6.1/texturecraft-0.6.1-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -1768,6 +1709,65 @@
   "tag": "v0.6.1",
   "verified": true,
   "version": "0.6.1-1"
+ },
+ "https://github.com/storytold/texturecraft/releases/download/v0.7.0/texturecraft-0.7.0-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "texturecraft"
+   ],
+   [
+    "Version",
+    "0.7.0-1"
+   ],
+   [
+    "Section",
+    "graphics"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "TextureCraft maintainers <texturecraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "144282"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/texturecraft"
+   ],
+   [
+    "Description",
+    "Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner."
+   ]
+  ],
+  "filename": "storytold/texturecraft/releases/download/v0.7.0/texturecraft-0.7.0-linux-x86_64.deb",
+  "id": "texturecraft",
+  "md5": "7c3b68fda9a15f258f5390d4de34f158",
+  "package": "texturecraft",
+  "sha1": "ece3894156df559e1b40a691742e345bcbfb7167",
+  "sha256": "89151584233281f3ed5b74f8f04d56c96d76fa347fe2b2e08983b5a07477c427",
+  "size": 71194062,
+  "tag": "v0.7.0",
+  "verified": true,
+  "version": "0.7.0-1"
  },
  "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.deb": {
   "architecture": "amd64",
