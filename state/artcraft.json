@@ -1415,65 +1415,6 @@
   "verified": true,
   "version": "0.23.2-1"
  },
- "https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "photocraft"
-   ],
-   [
-    "Version",
-    "0.23.1-1"
-   ],
-   [
-    "Section",
-    "graphics"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "PhotoCraft maintainers <photocraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "265653"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/photocraft"
-   ],
-   [
-    "Description",
-    "Open-source, native image editor with familiar, professional tools.\n Layers, masks, adjustment layers, layer styles, type and brushes; opens and\n saves layered PSD/PSB files; 8/16/32-bit documents; GPU compositing (wgpu).\n Includes photocraft-cli, a headless converter and command runner."
-   ]
-  ],
-  "filename": "storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-linux-x86_64.deb",
-  "id": "photocraft",
-  "md5": "71faf84d255523b8e41c7caacb908e84",
-  "package": "photocraft",
-  "sha1": "cbf642b563a103021119501251c1656a78b4a1ff",
-  "sha256": "baabdcdbe46df2f72ccf6ecc2e98be00fbc33dbd4c1cd9426362a89a4b95f673",
-  "size": 141624678,
-  "tag": "v0.23.1",
-  "verified": true,
-  "version": "0.23.1-1"
- },
  "https://github.com/storytold/photocraft/releases/download/v0.24.1/photocraft-0.24.1-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -1532,6 +1473,65 @@
   "tag": "v0.24.1",
   "verified": true,
   "version": "0.24.1-1"
+ },
+ "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "photocraft"
+   ],
+   [
+    "Version",
+    "0.24.2-1"
+   ],
+   [
+    "Section",
+    "graphics"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "PhotoCraft maintainers <photocraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "419192"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/photocraft"
+   ],
+   [
+    "Description",
+    "Open-source, native image editor with familiar, professional tools.\n Layers, masks, adjustment layers, layer styles, type and brushes; opens and\n saves layered PSD/PSB files; 8/16/32-bit documents; GPU compositing (wgpu).\n Includes photocraft-cli, a headless converter and command runner."
+   ]
+  ],
+  "filename": "storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.deb",
+  "id": "photocraft",
+  "md5": "3964b7a277886113b0384e091f1e0df5",
+  "package": "photocraft",
+  "sha1": "66841876e0c0c0f33172e1c68623c7ee3c9ca74c",
+  "sha256": "c836d62379c2c7bfc30e516b3462b43aef06aa0872563b127a4710d11f03b457",
+  "size": 204131244,
+  "tag": "v0.24.2",
+  "verified": true,
+  "version": "0.24.2-1"
  },
  "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-linux-x86_64.deb": {
   "architecture": "amd64",
