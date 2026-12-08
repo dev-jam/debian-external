@@ -117,65 +117,6 @@
   "verified": true,
   "version": "0.21.0-1"
  },
- "https://github.com/storytold/craft-anything/releases/download/v0.6.0/craft-anything-0.6.0-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "craft-anything"
-   ],
-   [
-    "Version",
-    "0.6.0-1"
-   ],
-   [
-    "Section",
-    "devel"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "Craft Anything maintainers <craft-anything@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "134895"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/craft-anything"
-   ],
-   [
-    "Description",
-    "Find out how any software works, then craft your own.\n Evidence-backed answers about programs, apps, files, websites and phones\n (executables, archives, web bundles, Android packages, WebAssembly), from a\n native desktop app, a CLI and an MCP server."
-   ]
-  ],
-  "filename": "storytold/craft-anything/releases/download/v0.6.0/craft-anything-0.6.0-linux-x86_64.deb",
-  "id": "craft-anything",
-  "md5": "043941fc3174053504141a24438bd90f",
-  "package": "craft-anything",
-  "sha1": "175b08fc594a7efdcef1edaf35d5f106b84688a8",
-  "sha256": "310aed21a960aabc30274de69a992ec5e89675d540d38a355a9bc6ccddf36cb6",
-  "size": 70463518,
-  "tag": "v0.6.0",
-  "verified": true,
-  "version": "0.6.0-1"
- },
  "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -234,6 +175,65 @@
   "tag": "v0.6.1",
   "verified": true,
   "version": "0.6.1-1"
+ },
+ "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "craft-anything"
+   ],
+   [
+    "Version",
+    "0.7.0-1"
+   ],
+   [
+    "Section",
+    "devel"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "Craft Anything maintainers <craft-anything@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "145186"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/craft-anything"
+   ],
+   [
+    "Description",
+    "Find out how any software works, then craft your own.\n Evidence-backed answers about programs, apps, files, websites and phones\n (executables, archives, web bundles, Android packages, WebAssembly), from a\n native desktop app, a CLI and an MCP server."
+   ]
+  ],
+  "filename": "storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-linux-x86_64.deb",
+  "id": "craft-anything",
+  "md5": "389f0ea28b9ad832180c2843ed2021d1",
+  "package": "craft-anything",
+  "sha1": "1b6122a7190ccd6a91208edd13aeef72afffaee2",
+  "sha256": "565658dd814e51b342c93af69190a303e72fe0941de11125b4614a39edeab4a6",
+  "size": 75222834,
+  "tag": "v0.7.0",
+  "verified": true,
+  "version": "0.7.0-1"
  },
  "https://github.com/storytold/craft-launcher/releases/download/v0.20.6/artcraft-launcher-0.20.6-linux-x86_64.deb": {
   "architecture": "amd64",
@@ -1651,65 +1651,6 @@
   "verified": true,
   "version": "0.21.0-1"
  },
- "https://github.com/storytold/texturecraft/releases/download/v0.7.0/texturecraft-0.7.0-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "texturecraft"
-   ],
-   [
-    "Version",
-    "0.7.0-1"
-   ],
-   [
-    "Section",
-    "graphics"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "TextureCraft maintainers <texturecraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "144282"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/texturecraft"
-   ],
-   [
-    "Description",
-    "Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner."
-   ]
-  ],
-  "filename": "storytold/texturecraft/releases/download/v0.7.0/texturecraft-0.7.0-linux-x86_64.deb",
-  "id": "texturecraft",
-  "md5": "7c3b68fda9a15f258f5390d4de34f158",
-  "package": "texturecraft",
-  "sha1": "ece3894156df559e1b40a691742e345bcbfb7167",
-  "sha256": "89151584233281f3ed5b74f8f04d56c96d76fa347fe2b2e08983b5a07477c427",
-  "size": 71194062,
-  "tag": "v0.7.0",
-  "verified": true,
-  "version": "0.7.0-1"
- },
  "https://github.com/storytold/texturecraft/releases/download/v0.7.1/texturecraft-0.7.1-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -1768,6 +1709,65 @@
   "tag": "v0.7.1",
   "verified": true,
   "version": "0.7.1-1"
+ },
+ "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "texturecraft"
+   ],
+   [
+    "Version",
+    "0.7.2-1"
+   ],
+   [
+    "Section",
+    "graphics"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "TextureCraft maintainers <texturecraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "145392"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/texturecraft"
+   ],
+   [
+    "Description",
+    "Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner."
+   ]
+  ],
+  "filename": "storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.deb",
+  "id": "texturecraft",
+  "md5": "3550bb045f79415171fd2990d30cf340",
+  "package": "texturecraft",
+  "sha1": "799b5d4be343b7bde998902b4332eee66af9adfb",
+  "sha256": "198b9adcbdc70ea8991660db4893c5c2d4713a11189210aa6184eb566cbbd579",
+  "size": 71704518,
+  "tag": "v0.7.2",
+  "verified": true,
+  "version": "0.7.2-1"
  },
  "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.deb": {
   "architecture": "amd64",
