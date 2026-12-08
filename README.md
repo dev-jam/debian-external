@@ -39,11 +39,7 @@ Suite `trixie`, architecture `amd64`.
 | Component | Contents |
 | --- | --- |
 | `apps` | Clementine (trixie build), fastfetch, FreeTube, geteduroam (CLI and GUI), Jan, MarkText, modulejail, Navidrome, PipeWeaver, Rescuezilla, systemctl-tui, systemd-manager-tui, Tartube (STRICT build), WinBoat, windows95, yserver |
-| `artcraft` | Disabled (not published): the official ArtCraft apt repository works again. The entries stay in `config.toml` for now |
-
-A component listed in `disabled_components` in `config.toml` is neither
-fetched nor published; its entries and `state/<component>.json` stay, so it
-can be switched on again by removing it from that list.
+| `artcraft` | ArtCraft Launcher and the Craft App Suite apps of `github.com/storytold`, while the official ArtCraft apt repository is unusable |
 
 ## Using it
 

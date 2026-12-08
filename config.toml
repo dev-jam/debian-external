@@ -8,16 +8,11 @@
 #   package     optional: expected Package field (string or list)
 #   prerelease  optional: also use pre-releases (default false)
 #   keep        optional: versions kept in the index (default repository.keep)
-# repository.disabled_components switches components off without deleting
-# anything: their packages are not fetched or published, their entries below
-# and their state file stay. Remove a component from that list to switch it on.
 # Assets without a published SHA-256 (asset digest or SHA256SUMS file) are skipped.
 
 [repository]
 suite = "trixie"
 components = ["apps", "artcraft"]
-# artcraft: getartcraft.com/apt works again (December 2026); entries kept for now
-disabled_components = ["artcraft"]
 architectures = ["amd64"]
 origin = "dev-jam external"
 label = "dev-jam external"
@@ -136,7 +131,7 @@ component = "apps"
 repo = "joske/yserver"
 asset = '^yserver_[0-9][^_]*_amd64\.deb$'
 
-# --- artcraft (disabled: getartcraft.com/apt works again) ---
+# --- artcraft (while getartcraft.com/apt is unusable) ---
 
 [[package]]
 id = "artcraft-launcher"
