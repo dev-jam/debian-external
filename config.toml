@@ -131,7 +131,7 @@ component = "apps"
 repo = "joske/yserver"
 asset = '^yserver_[0-9][^_]*_amd64\.deb$'
 
-# --- artcraft (while getartcraft.com/apt is unusable) ---
+# --- artcraft (backup for getartcraft.com/apt, in case that breaks again) ---
 
 [[package]]
 id = "artcraft-launcher"
