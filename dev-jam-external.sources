@@ -5,6 +5,6 @@
 Types: deb
 URIs: mirror+https://dev-jam.github.io/debian-external/mirrors.txt
 Suites: trixie
-Components: apps artcraft
+Components: apps
 Architectures: amd64
 Signed-By: /usr/share/keyrings/dev-jam-external.asc

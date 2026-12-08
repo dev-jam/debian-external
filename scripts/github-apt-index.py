@@ -23,6 +23,11 @@ Then it writes dists/<suite>/<component>/binary-<arch>/Packages(.gz) for every
 component, the Release file, InRelease and Release.gpg, mirrors.txt and the
 public key into the output directory.
 
+Components listed in repository.disabled_components are switched off: their
+packages are neither fetched nor published, but their configuration entries
+and state file are left untouched, so removing the component from that list
+switches it on again.
+
 A package that fails keeps its previous state entries; the others are still
 published. The exit code is 1 when anything failed, 0 otherwise.
 
@@ -145,6 +150,14 @@ def load_config(path):
         cfg = tomllib.load(fh)
     repo = cfg["repository"]
     repo.setdefault("keep", 2)
+    repo.setdefault("disabled_components", [])
+    for comp in repo["disabled_components"]:
+        if comp not in repo["components"]:
+            sys.exit(f"config: disabled component {comp} is not in repository.components")
+    # Components that are fetched and published; disabled ones are left alone
+    repo["active_components"] = [c for c in repo["components"] if c not in repo["disabled_components"]]
+    if not repo["active_components"]:
+        sys.exit("config: every component is disabled")
     seen = set()
     for pkg in cfg.get("package", []):
         for key in ("id", "component", "repo", "asset"):
@@ -319,7 +332,7 @@ def write_indexes(cfg, states, out):
     repo = cfg["repository"]
     suite_dir = out / "dists" / repo["suite"]
     files = []
-    for comp in repo["components"]:
+    for comp in repo["active_components"]:
         entries = sorted(states[comp].values(),
                          key=functools.cmp_to_key(lambda a, b: (a["package"] > b["package"]) - (a["package"] < b["package"])
                                                   or version_cmp(a["version"], b["version"])))
@@ -340,7 +353,7 @@ def write_indexes(cfg, states, out):
         f"Codename: {repo['suite']}",
         f"Date: {formatdate(usegmt=True)}",
         f"Architectures: {' '.join(repo['architectures'])}",
-        f"Components: {' '.join(repo['components'])}",
+        f"Components: {' '.join(repo['active_components'])}",
         f"Description: {repo['description']}",
     ]
     for title, algo in (("MD5Sum", "md5"), ("SHA256", "sha256")):
@@ -376,7 +389,9 @@ def main():
     cfg = load_config(args.config)
     repo = cfg["repository"]
     token = os.environ.get("GITHUB_TOKEN", "")
-    states = {comp: load_state(args.state, comp) for comp in repo["components"]}
+    states = {comp: load_state(args.state, comp) for comp in repo["active_components"]}
+    for comp in repo["disabled_components"]:
+        log(f"{comp}: component disabled; not fetched or published, state left as is")
 
     failed = []
     if not args.no_fetch:
@@ -384,10 +399,12 @@ def main():
             for pkg in cfg.get("package", []):
                 if args.only and pkg["id"] not in args.only:
                     continue
+                if pkg["component"] in repo["disabled_components"]:
+                    continue
                 log(f"{pkg['component']}/{pkg['id']} ({pkg['repo']})")
                 if not update_package(pkg, states[pkg["component"]], repo["architectures"], token, workdir):
                     failed.append(pkg["id"])
-        for comp in repo["components"]:
+        for comp in repo["active_components"]:
             save_state(args.state, comp, states[comp])
 
     if args.out.exists():
@@ -404,7 +421,7 @@ def main():
         shutil.copy(extra, args.out / Path(extra).name)
 
     total = sum(len(s) for s in states.values())
-    log(f"Published {total} debs in {len(repo['components'])} components to {args.out}")
+    log(f"Published {total} debs in {len(repo['active_components'])} components to {args.out}")
     if failed:
         log(f"FAILED: {' '.join(failed)}")
         return 1
