@@ -903,61 +903,6 @@
   "verified": true,
   "version": "0.8.8"
  },
- "https://github.com/jnuyens/modulejail/releases/download/v1.6.2/modulejail_1.6.2_all.deb": {
-  "architecture": "all",
-  "control": [
-   [
-    "Package",
-    "modulejail"
-   ],
-   [
-    "Version",
-    "1.6.2"
-   ],
-   [
-    "Section",
-    "admin"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "all"
-   ],
-   [
-    "Maintainer",
-    "Jasper Nuyens <jnuyens@linuxbe.com>"
-   ],
-   [
-    "Depends",
-    "coreutils, findutils, awk | mawk | gawk | original-awk"
-   ],
-   [
-    "Recommends",
-    "curl | wget"
-   ],
-   [
-    "Homepage",
-    "https://modulejail.com"
-   ],
-   [
-    "Description",
-    "Shrink Linux kernel-module attack surface\n ModuleJail snapshots the set of currently loaded modules and writes a\n modprobe.d blacklist for every kernel module not currently in use,\n minus a built-in baseline and an optional sysadmin-supplied whitelist.\n .\n Aimed at Linux fleet operators who need to harden many servers against\n the wave of AI-assisted kernel privilege-escalation discoveries. Every\n additional loaded module is additional latent attack surface for the\n next disclosed CVE.\n .\n No daemon, no continuous monitoring, no AI inside the tool. One shell\n script, run once on a steady-state host, that writes one modprobe.d\n blacklist file."
-   ]
-  ],
-  "filename": "jnuyens/modulejail/releases/download/v1.6.2/modulejail_1.6.2_all.deb",
-  "id": "modulejail",
-  "md5": "e6cb01c0ee81ee16dea2abed7f9b2bb3",
-  "package": "modulejail",
-  "sha1": "b7ee03008767412a5570989f74659724bebfbd87",
-  "sha256": "9c868f8f668cd892c43641d6620b56f2a29f55af13838c0a19ae441a8bff64ef",
-  "size": 59008,
-  "tag": "v1.6.2",
-  "verified": true,
-  "version": "1.6.2"
- },
  "https://github.com/jnuyens/modulejail/releases/download/v1.6.3/modulejail_1.6.3_all.deb": {
   "architecture": "all",
   "control": [
@@ -1012,6 +957,61 @@
   "tag": "v1.6.3",
   "verified": true,
   "version": "1.6.3"
+ },
+ "https://github.com/jnuyens/modulejail/releases/download/v1.6.4/modulejail_1.6.4_all.deb": {
+  "architecture": "all",
+  "control": [
+   [
+    "Package",
+    "modulejail"
+   ],
+   [
+    "Version",
+    "1.6.4"
+   ],
+   [
+    "Section",
+    "admin"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "all"
+   ],
+   [
+    "Maintainer",
+    "Jasper Nuyens <jnuyens@linuxbe.com>"
+   ],
+   [
+    "Depends",
+    "coreutils, findutils, awk | mawk | gawk | original-awk"
+   ],
+   [
+    "Recommends",
+    "curl | wget"
+   ],
+   [
+    "Homepage",
+    "https://modulejail.com"
+   ],
+   [
+    "Description",
+    "Shrink Linux kernel-module attack surface\n ModuleJail snapshots the set of currently loaded modules and writes a\n modprobe.d blacklist for every kernel module not currently in use,\n minus a built-in baseline and an optional sysadmin-supplied whitelist.\n .\n Aimed at Linux fleet operators who need to harden many servers against\n the wave of AI-assisted kernel privilege-escalation discoveries. Every\n additional loaded module is additional latent attack surface for the\n next disclosed CVE.\n .\n No daemon, no continuous monitoring, no AI inside the tool. One shell\n script, run once on a steady-state host, that writes one modprobe.d\n blacklist file."
+   ]
+  ],
+  "filename": "jnuyens/modulejail/releases/download/v1.6.4/modulejail_1.6.4_all.deb",
+  "id": "modulejail",
+  "md5": "7763fec093e433248899d4c858622a01",
+  "package": "modulejail",
+  "sha1": "8a0bc6981f61fb24ab46aecf567c258e29e84c78",
+  "sha256": "e90c432a67bc97ad2484e27f5fd1ca264d68368ef9d6e999f7524fb4c0452c02",
+  "size": 68640,
+  "tag": "v1.6.4",
+  "verified": true,
+  "version": "1.6.4"
  },
  "https://github.com/joske/yserver/releases/download/v1.8.0/yserver_1.8.0-1_amd64.deb": {
   "architecture": "amd64",
