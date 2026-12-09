@@ -235,65 +235,6 @@
   "verified": true,
   "version": "0.7.0-1"
  },
- "https://github.com/storytold/craft-launcher/releases/download/v0.20.6/artcraft-launcher-0.20.6-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "artcraft-launcher"
-   ],
-   [
-    "Version",
-    "0.20.6-1"
-   ],
-   [
-    "Section",
-    "utils"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "55044"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://github.com/storytold/craft-launcher"
-   ],
-   [
-    "Description",
-    "Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray."
-   ]
-  ],
-  "filename": "storytold/craft-launcher/releases/download/v0.20.6/artcraft-launcher-0.20.6-linux-x86_64.deb",
-  "id": "artcraft-launcher",
-  "md5": "cbf62bfcafb2f72ecdf619caaa1149ca",
-  "package": "artcraft-launcher",
-  "sha1": "76b8d22c1d06bcb54350ea3d821f44379745ce08",
-  "sha256": "d04444debc5d2116b4f4ad76e985be0bbc5b01bf86b32c4b30cc03ea678559de",
-  "size": 25733456,
-  "tag": "v0.20.6",
-  "verified": true,
-  "version": "0.20.6-1"
- },
  "https://github.com/storytold/craft-launcher/releases/download/v0.20.7/artcraft-launcher-0.20.7-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -352,6 +293,65 @@
   "tag": "v0.20.7",
   "verified": true,
   "version": "0.20.7-1"
+ },
+ "https://github.com/storytold/craft-launcher/releases/download/v0.20.8/artcraft-launcher-0.20.8-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "artcraft-launcher"
+   ],
+   [
+    "Version",
+    "0.20.8-1"
+   ],
+   [
+    "Section",
+    "utils"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "55149"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://github.com/storytold/craft-launcher"
+   ],
+   [
+    "Description",
+    "Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray."
+   ]
+  ],
+  "filename": "storytold/craft-launcher/releases/download/v0.20.8/artcraft-launcher-0.20.8-linux-x86_64.deb",
+  "id": "artcraft-launcher",
+  "md5": "2a7086a70bfbecc552705d304b42f7bd",
+  "package": "artcraft-launcher",
+  "sha1": "293e04170c5756a37238ba14c0d19e0454a619a9",
+  "sha256": "64e24e9d96c600ceb840f1172b0e8f2dc111310f91f9369f3f18a835e002b57a",
+  "size": 25834266,
+  "tag": "v0.20.8",
+  "verified": true,
+  "version": "0.20.8-1"
  },
  "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.deb": {
   "architecture": "amd64",
@@ -1415,65 +1415,6 @@
   "verified": true,
   "version": "0.23.2-1"
  },
- "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "photocraft"
-   ],
-   [
-    "Version",
-    "0.24.2-1"
-   ],
-   [
-    "Section",
-    "graphics"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "PhotoCraft maintainers <photocraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "419192"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/photocraft"
-   ],
-   [
-    "Description",
-    "Open-source, native image editor with familiar, professional tools.\n Layers, masks, adjustment layers, layer styles, type and brushes; opens and\n saves layered PSD/PSB files; 8/16/32-bit documents; GPU compositing (wgpu).\n Includes photocraft-cli, a headless converter and command runner."
-   ]
-  ],
-  "filename": "storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-linux-x86_64.deb",
-  "id": "photocraft",
-  "md5": "3964b7a277886113b0384e091f1e0df5",
-  "package": "photocraft",
-  "sha1": "66841876e0c0c0f33172e1c68623c7ee3c9ca74c",
-  "sha256": "c836d62379c2c7bfc30e516b3462b43aef06aa0872563b127a4710d11f03b457",
-  "size": 204131244,
-  "tag": "v0.24.2",
-  "verified": true,
-  "version": "0.24.2-1"
- },
  "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -1532,6 +1473,65 @@
   "tag": "v0.24.3",
   "verified": true,
   "version": "0.24.3-1"
+ },
+ "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "photocraft"
+   ],
+   [
+    "Version",
+    "0.24.4-1"
+   ],
+   [
+    "Section",
+    "graphics"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "PhotoCraft maintainers <photocraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "427951"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/photocraft"
+   ],
+   [
+    "Description",
+    "Open-source, native image editor with familiar, professional tools.\n Layers, masks, adjustment layers, layer styles, type and brushes; opens and\n saves layered PSD/PSB files; 8/16/32-bit documents; GPU compositing (wgpu).\n Includes photocraft-cli, a headless converter and command runner."
+   ]
+  ],
+  "filename": "storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-x86_64.deb",
+  "id": "photocraft",
+  "md5": "cef22718a9843c08e8613f40e92fe282",
+  "package": "photocraft",
+  "sha1": "216bda4cd75f193de40a0c5867bcd7d315959aa0",
+  "sha256": "9931619ee6a8a76c42841610ec7c2c97ee9f681d91cd4e4fe07b79746fd40b57",
+  "size": 208187482,
+  "tag": "v0.24.4",
+  "verified": true,
+  "version": "0.24.4-1"
  },
  "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-linux-x86_64.deb": {
   "architecture": "amd64",
