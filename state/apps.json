@@ -1,71 +1,4 @@
 {
- "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.25.3-beta/freetube_0.25.3_beta_amd64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "freetube"
-   ],
-   [
-    "Version",
-    "0.25.3"
-   ],
-   [
-    "License",
-    "AGPL-3.0-or-later"
-   ],
-   [
-    "Vendor",
-    "FreeTube Team <FreeTubeApp@protonmail.com>"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "FreeTube Team <FreeTubeApp@protonmail.com>"
-   ],
-   [
-    "Installed-Size",
-    "320674"
-   ],
-   [
-    "Depends",
-    "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0"
-   ],
-   [
-    "Recommends",
-    "libappindicator3-1"
-   ],
-   [
-    "Section",
-    "default"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Homepage",
-    "https://github.com/FreeTubeApp/FreeTube#readme"
-   ],
-   [
-    "Description",
-    "\n  A private YouTube client"
-   ]
-  ],
-  "filename": "FreeTubeApp/FreeTube/releases/download/v0.25.3-beta/freetube_0.25.3_beta_amd64.deb",
-  "id": "freetube",
-  "md5": "8101c191c1c79a5f400e2d4ee5b31eb6",
-  "package": "freetube",
-  "sha1": "d24daa9b578cd5cd9ba0599893177dfe6c0928cc",
-  "sha256": "3a75dc4ef65edf184222c3389855be4699d04cce321e9695bb2989a50db2ba5d",
-  "size": 99748088,
-  "tag": "v0.25.3-beta",
-  "verified": true,
-  "version": "0.25.3"
- },
  "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube_0.26.0_beta_amd64.deb": {
   "architecture": "amd64",
   "control": [
@@ -132,6 +65,73 @@
   "tag": "v0.26.0-beta",
   "verified": true,
   "version": "0.26.0"
+ },
+ "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube_0.26.1_beta_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "freetube"
+   ],
+   [
+    "Version",
+    "0.26.1"
+   ],
+   [
+    "License",
+    "AGPL-3.0-or-later"
+   ],
+   [
+    "Vendor",
+    "FreeTube Team <noreply@example.com>"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "FreeTube Team <noreply@example.com>"
+   ],
+   [
+    "Installed-Size",
+    "294123"
+   ],
+   [
+    "Depends",
+    "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0"
+   ],
+   [
+    "Recommends",
+    "libappindicator3-1"
+   ],
+   [
+    "Section",
+    "default"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://github.com/FreeTubeApp/FreeTube#readme"
+   ],
+   [
+    "Description",
+    "\n  A private YouTube client"
+   ]
+  ],
+  "filename": "FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube_0.26.1_beta_amd64.deb",
+  "id": "freetube",
+  "md5": "0f0b54c8538244341c0556193d20044a",
+  "package": "freetube",
+  "sha1": "aea3e4fb5cb9ba3f950ae2ebdb884776064c338a",
+  "sha256": "43312993944414c2bb96231268b557d11c9b13d56c0899de1fe60b0cc80ce398",
+  "size": 101506660,
+  "tag": "v0.26.1-beta",
+  "verified": true,
+  "version": "0.26.1"
  },
  "https://github.com/axcore/tartube/releases/download/v2.5.231/python3-tartube_2.5.231-STRICT.deb": {
   "architecture": "all",
@@ -1013,7 +1013,7 @@
   "verified": true,
   "version": "1.6.4"
  },
- "https://github.com/joske/yserver/releases/download/v1.8.0/yserver_1.8.0-1_amd64.deb": {
+ "https://github.com/joske/yserver/releases/download/v1.10.0/yserver_1.10.0-1_amd64.deb": {
   "architecture": "amd64",
   "control": [
    [
@@ -1022,7 +1022,7 @@
    ],
    [
     "Version",
-    "1.8.0-1"
+    "1.10.0-1"
    ],
    [
     "Architecture",
@@ -1034,7 +1034,7 @@
    ],
    [
     "Installed-Size",
-    "10620"
+    "11383"
    ],
    [
     "Depends",
@@ -1065,16 +1065,16 @@
     "modern X11 server written from scratch in Rust (DRM/KMS + Vulkan)\n yserver is a modern X11 server written from scratch in Rust. The goal is not\n to clone Xorg but to provide a practical X11 server that runs real desktop\n environments, window managers and applications on modern Linux while dropping\n legacy baggage (multiple screens, non-TrueColor visuals, indirect GLX, the\n DDX driver ABI, endian-swapped clients, and so on).\n .\n It drives the GPU directly through atomic DRM/KMS and composites with Vulkan.\n There is no seat manager: it opens /dev/dri and /dev/input directly, so the\n user running it needs access to both (see /usr/share/doc/yserver/setup.md).\n It runs full MATE/XFCE/Cinnamon/Plasma desktops and window managers such as\n FVWM3, e16 and wmaker, and implements a broad set of extensions (Composite,\n DAMAGE, DRI3, GLX, Present, RANDR, RENDER, SHAPE, SYNC, XFIXES, XInput, and\n more).\n .\n This package provides the standalone DRM/KMS server (yserver) and starty(1),\n a startx-style launcher for running it from a console."
    ]
   ],
-  "filename": "joske/yserver/releases/download/v1.8.0/yserver_1.8.0-1_amd64.deb",
+  "filename": "joske/yserver/releases/download/v1.10.0/yserver_1.10.0-1_amd64.deb",
   "id": "yserver",
-  "md5": "b8822e100d96470a6a2a79ebc3356bff",
+  "md5": "6842fec664ed08e1d5c3090f3229fa85",
   "package": "yserver",
-  "sha1": "a2ded6402600a64058f354b4a5b819ebf163cbe3",
-  "sha256": "098e03a277a62ef5641f04b2c8214556b441075177ec00ca01ebfb5c7f052de8",
-  "size": 3049700,
-  "tag": "v1.8.0",
+  "sha1": "8ef6073a764b04d51a382473f4b283695f2dd38c",
+  "sha256": "74c5519fc5eb945f129cbcc8ec605a0f2aaafe7e133e535b35ac9af7d92ba9a4",
+  "size": 3289824,
+  "tag": "v1.10.0",
   "verified": true,
-  "version": "1.8.0-1"
+  "version": "1.10.0-1"
  },
  "https://github.com/joske/yserver/releases/download/v1.9.0/yserver_1.9.0-1_amd64.deb": {
   "architecture": "amd64",
@@ -1850,6 +1850,140 @@
   "tag": "v0.8.0",
   "verified": true,
   "version": "0.8.0-1"
+ },
+ "https://github.com/unslothai/unsloth/releases/download/v0.1.932-beta/Unsloth-Desktop-Ubuntu.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "unsloth"
+   ],
+   [
+    "Version",
+    "0.1.932-beta"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Installed-Size",
+    "42142"
+   ],
+   [
+    "Maintainer",
+    "Unsloth AI"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://unsloth.ai/"
+   ],
+   [
+    "Depends",
+    "libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0"
+   ],
+   [
+    "Recommends",
+    "gstreamer1.0-plugins-bad, gstreamer1.0-plugins-good, gstreamer1.0-libav"
+   ],
+   [
+    "Provides",
+    "unsloth-studio-desktop"
+   ],
+   [
+    "Conflicts",
+    "unsloth-studio-desktop"
+   ],
+   [
+    "Replaces",
+    "unsloth-studio-desktop"
+   ],
+   [
+    "Description",
+    "Unsloth Desktop App\n (none)"
+   ]
+  ],
+  "filename": "unslothai/unsloth/releases/download/v0.1.932-beta/Unsloth-Desktop-Ubuntu.deb",
+  "id": "unsloth",
+  "md5": "69620690b86dfa25019fe4838ac6d888",
+  "package": "unsloth",
+  "sha1": "56837cc5977235d758d9629134dc5f57c483bb01",
+  "sha256": "2dcdc82646844c222c6d76fa4a1278b827d588fd292140fe45adab09d1b39935",
+  "size": 24881742,
+  "tag": "v0.1.932-beta",
+  "verified": true,
+  "version": "0.1.932-beta"
+ },
+ "https://github.com/unslothai/unsloth/releases/download/v0.1.933-beta/Unsloth-Desktop-Ubuntu.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "unsloth"
+   ],
+   [
+    "Version",
+    "0.1.933-beta"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Installed-Size",
+    "42187"
+   ],
+   [
+    "Maintainer",
+    "Unsloth AI"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://unsloth.ai/"
+   ],
+   [
+    "Depends",
+    "libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0"
+   ],
+   [
+    "Recommends",
+    "gstreamer1.0-plugins-bad, gstreamer1.0-plugins-good, gstreamer1.0-libav"
+   ],
+   [
+    "Provides",
+    "unsloth-studio-desktop"
+   ],
+   [
+    "Conflicts",
+    "unsloth-studio-desktop"
+   ],
+   [
+    "Replaces",
+    "unsloth-studio-desktop"
+   ],
+   [
+    "Description",
+    "Unsloth Desktop App\n (none)"
+   ]
+  ],
+  "filename": "unslothai/unsloth/releases/download/v0.1.933-beta/Unsloth-Desktop-Ubuntu.deb",
+  "id": "unsloth",
+  "md5": "d049f327d3289f7852729d4afc68b4c4",
+  "package": "unsloth",
+  "sha1": "f4cd4695ca85ea9c1622719b72c1d857cda9dbf0",
+  "sha256": "d45a96ece090940b5cf345ffb64f2386ef7dea6fd43401125d2c463373289ad9",
+  "size": 24929962,
+  "tag": "v0.1.933-beta",
+  "verified": true,
+  "version": "0.1.933-beta"
  },
  "https://github.com/winboat-org/winboat/releases/download/v0.9.1/winboat-0.9.1-amd64.deb": {
   "architecture": "amd64",
