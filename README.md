@@ -38,7 +38,7 @@ Suite `trixie`, architecture `amd64`.
 
 | Component | Contents |
 | --- | --- |
-| `apps` | Clementine (trixie build), fastfetch, FreeTube, geteduroam (CLI and GUI), Jan, MarkText, modulejail, Navidrome, PipeWeaver, Rescuezilla, systemctl-tui, systemd-manager-tui, Tartube (STRICT build), WinBoat, windows95, yserver |
+| `apps` | Clementine (trixie build), fastfetch, FreeTube, geteduroam (CLI and GUI), Jan, MarkText, modulejail, Navidrome, PipeWeaver, Rescuezilla, systemctl-tui, systemd-manager-tui, Tartube (STRICT build), Unsloth (Unsloth Studio desktop app), WinBoat, windows95, yserver |
 | `artcraft` | ArtCraft Launcher and the Craft App Suite apps of `github.com/storytold`. A backup for the official ArtCraft apt repository (`getartcraft.com/apt`), in case that breaks again; not in the default `dev-jam-external.sources` |
 
 ## Using it

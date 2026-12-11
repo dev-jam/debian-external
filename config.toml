@@ -114,6 +114,14 @@ asset = '(?i)^python3-tartube_[0-9].*-strict\.deb$'
 package = "python3-tartube"
 
 [[package]]
+# Unsloth Studio desktop app (Tauri). The tags say -beta but the releases are
+# not marked as pre-releases. Only the x64 deb, not Ubuntu-ARM64.
+id = "unsloth"
+component = "apps"
+repo = "unslothai/unsloth"
+asset = '^Unsloth-Desktop-Ubuntu\.deb$'
+
+[[package]]
 id = "winboat"
 component = "apps"
 repo = "winboat-org/winboat"
