@@ -251,7 +251,7 @@
   "verified": true,
   "version": "2.5.253-1"
  },
- "https://github.com/clementine-player/Clementine/releases/download/1.4.8/clementine_1.4.8.trixie_amd64.deb": {
+ "https://github.com/clementine-player/Clementine/releases/download/1.4.10/clementine_1.4.10.trixie_amd64.deb": {
   "architecture": "amd64",
   "control": [
    [
@@ -260,7 +260,7 @@
    ],
    [
     "Version",
-    "1.4.8~trixie"
+    "1.4.10~trixie"
    ],
    [
     "Architecture",
@@ -272,7 +272,7 @@
    ],
    [
     "Installed-Size",
-    "25414"
+    "26056"
    ],
    [
     "Depends",
@@ -295,16 +295,16 @@
     "Modern music player and library organiser inspired by Amarok 1.4\n Clementine focuses on a fast and easy-to-use interface for searching and\n playing your music.\n .\n Features include:\n   * Search and play your local music library\n   * Listen to internet radio from Last.fm, SomaFM, IntergalacticFM, Magnatune,\n     Jamendo and Icecast\n   * Create smart playlists and dynamic playlists\n   * Tabbed playlists, import and export M3U, XSPF, PLS, ASX and CUE\n   * Visualisations from projectM\n   * Lyrics and artist biographies and photos\n   * Transcode music into MP3, Ogg Vorbis, Ogg Speex, FLAC or AAC\n   * Edit tags on MP3 and OGG files, organise your music\n   * Download missing album cover art from Last.fm\n   * Cross-platform - works on Windows, Mac OS X and Linux\n   * Native desktop notifications on Linux (libnotify) and Mac OS X (Growl)\n   * Remote control using a Wii Remote, MPRIS or the command-line\n   * Copy music to your iPod, iPhone, MTP or mass-storage USB player\n   * Queue manager"
    ]
   ],
-  "filename": "clementine-player/Clementine/releases/download/1.4.8/clementine_1.4.8.trixie_amd64.deb",
+  "filename": "clementine-player/Clementine/releases/download/1.4.10/clementine_1.4.10.trixie_amd64.deb",
   "id": "clementine",
-  "md5": "46d52daa0ba46e81e1451c7526d3118c",
+  "md5": "27e84f356fd8d14b30f421f2a96d730a",
   "package": "clementine",
-  "sha1": "0251f374340f893d947f387e345b79564122d058",
-  "sha256": "704e3ae2465ef5a44d8b652e31da243aa6ce7c1f41499c225ed7480d04ca02b5",
-  "size": 6632852,
-  "tag": "1.4.8",
+  "sha1": "9ceb2ea94c42077e286cbfec4c7619a1ceb81f8e",
+  "sha256": "8d72ce26d8f62b14f3d6ac0a04ecf2951ccbe764a7dd0ff6fd936f229c398aa4",
+  "size": 6869904,
+  "tag": "1.4.10",
   "verified": true,
-  "version": "1.4.8~trixie"
+  "version": "1.4.10~trixie"
  },
  "https://github.com/clementine-player/Clementine/releases/download/1.4.9/clementine_1.4.9.trixie_amd64.deb": {
   "architecture": "amd64",
