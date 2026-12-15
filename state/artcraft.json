@@ -235,65 +235,6 @@
   "verified": true,
   "version": "0.7.0-1"
  },
- "https://github.com/storytold/craft-launcher/releases/download/v0.20.8/artcraft-launcher-0.20.8-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "artcraft-launcher"
-   ],
-   [
-    "Version",
-    "0.20.8-1"
-   ],
-   [
-    "Section",
-    "utils"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "55149"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://github.com/storytold/craft-launcher"
-   ],
-   [
-    "Description",
-    "Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray."
-   ]
-  ],
-  "filename": "storytold/craft-launcher/releases/download/v0.20.8/artcraft-launcher-0.20.8-linux-x86_64.deb",
-  "id": "artcraft-launcher",
-  "md5": "2a7086a70bfbecc552705d304b42f7bd",
-  "package": "artcraft-launcher",
-  "sha1": "293e04170c5756a37238ba14c0d19e0454a619a9",
-  "sha256": "64e24e9d96c600ceb840f1172b0e8f2dc111310f91f9369f3f18a835e002b57a",
-  "size": 25834266,
-  "tag": "v0.20.8",
-  "verified": true,
-  "version": "0.20.8-1"
- },
  "https://github.com/storytold/craft-launcher/releases/download/v0.20.9/artcraft-launcher-0.20.9-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -352,6 +293,65 @@
   "tag": "v0.20.9",
   "verified": true,
   "version": "0.20.9-1"
+ },
+ "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "artcraft-launcher"
+   ],
+   [
+    "Version",
+    "0.21.0-1"
+   ],
+   [
+    "Section",
+    "utils"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "ArtCraft Launcher maintainers <craft-launcher@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "46397"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://github.com/storytold/craft-launcher"
+   ],
+   [
+    "Description",
+    "Install, update and launch the Craft App Suite.\n ArtCraft Launcher lists PhotoCraft, LightCraft, FilmCraft, DesignCraft,\n VectorCraft, PdfCraft, EffectCraft, WordCraft, DeckCraft, GridCraft, CADCraft,\n SoundCraft and FigCraft, installs the right build for this computer and keeps\n them up to date from GitHub releases. It can live in the system tray."
+   ]
+  ],
+  "filename": "storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-x86_64.deb",
+  "id": "artcraft-launcher",
+  "md5": "ca081ffa7dee3a2c688d5f8aaba1a903",
+  "package": "artcraft-launcher",
+  "sha1": "b21d6cf843d213857a0ad0ba013b43a6e6ed6c07",
+  "sha256": "5a35659d27f10a00d4fc579e3f7a6735bd88f9e335394b95e7b879553f0b967b",
+  "size": 22832704,
+  "tag": "v0.21.0",
+  "verified": true,
+  "version": "0.21.0-1"
  },
  "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.deb": {
   "architecture": "amd64",
