@@ -707,65 +707,6 @@
   "verified": true,
   "version": "0.26.0-1"
  },
- "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "figcraft"
-   ],
-   [
-    "Version",
-    "0.19.0-1"
-   ],
-   [
-    "Section",
-    "graphics"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "FigCraft maintainers <figcraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "248657"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/figcraft"
-   ],
-   [
-    "Description",
-    "Open-source, native interface design and prototyping tool.\n Frames, vector shapes and text on an infinite canvas; auto layout and\n constraints; components, variants, styles and variables; interactive\n prototypes with a presentation mode; SVG and PNG export; GPU rendering (wgpu)."
-   ]
-  ],
-  "filename": "storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.deb",
-  "id": "figcraft",
-  "md5": "f3f37585dc7ec920235f4f97e8d9bbcb",
-  "package": "figcraft",
-  "sha1": "cfc0601cb55e5e359b9c8add6d8aa286ab218e36",
-  "sha256": "17aeef0bff3105ae315d9f4b2ab793ab9dcb42cee6f634fae0c01073dc0216a5",
-  "size": 119565488,
-  "tag": "v0.19.0",
-  "verified": true,
-  "version": "0.19.0-1"
- },
  "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -824,6 +765,65 @@
   "tag": "v0.20.0",
   "verified": true,
   "version": "0.20.0-1"
+ },
+ "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "figcraft"
+   ],
+   [
+    "Version",
+    "0.21.0-1"
+   ],
+   [
+    "Section",
+    "graphics"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "FigCraft maintainers <figcraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "307949"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/figcraft"
+   ],
+   [
+    "Description",
+    "Open-source, native interface design and prototyping tool.\n Frames, vector shapes and text on an infinite canvas; auto layout and\n constraints; components, variants, styles and variables; interactive\n prototypes with a presentation mode; SVG and PNG export; GPU rendering (wgpu)."
+   ]
+  ],
+  "filename": "storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-linux-x86_64.deb",
+  "id": "figcraft",
+  "md5": "042bc734d75e06c72bcf8eb6bc2d09fd",
+  "package": "figcraft",
+  "sha1": "c061165e2017ece4df2ddad559b724db4cc69ae5",
+  "sha256": "76bb02ee1cce4f567167576647b1a2f03fbc29404f4596c18ff30db9db1a24f6",
+  "size": 146868464,
+  "tag": "v0.21.0",
+  "verified": true,
+  "version": "0.21.0-1"
  },
  "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.deb": {
   "architecture": "amd64",
@@ -1769,65 +1769,6 @@
   "verified": true,
   "version": "0.7.3-1"
  },
- "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "vectorcraft"
-   ],
-   [
-    "Version",
-    "0.25.2-1"
-   ],
-   [
-    "Section",
-    "graphics"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "VectorCraft maintainers <vectorcraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "491829"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/vectorcraft"
-   ],
-   [
-    "Description",
-    "Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner."
-   ]
-  ],
-  "filename": "storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.deb",
-  "id": "vectorcraft",
-  "md5": "ef604d3989e1e313ef873243f8d544ac",
-  "package": "vectorcraft",
-  "sha1": "abf2f41f3917285a72d3b4f61e10b50e17d9516b",
-  "sha256": "07be8e6ffd83860344ceccbfe59eec3f1c5cb47cd98b1a7ede49ee8bf22d0f26",
-  "size": 232353668,
-  "tag": "v0.25.2",
-  "verified": true,
-  "version": "0.25.2-1"
- },
  "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -1886,6 +1827,65 @@
   "tag": "v0.25.3",
   "verified": true,
   "version": "0.25.3-1"
+ },
+ "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "vectorcraft"
+   ],
+   [
+    "Version",
+    "0.26.0-1"
+   ],
+   [
+    "Section",
+    "graphics"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "VectorCraft maintainers <vectorcraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "638395"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/vectorcraft"
+   ],
+   [
+    "Description",
+    "Open-source, native vector illustration app.\n Pen, shape and brush tools, artboards, type, gradients, symbols and live\n effects; opens and saves SVG and PDF.\n Includes vectorcraft-cli, a headless converter and command runner."
+   ]
+  ],
+  "filename": "storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-linux-x86_64.deb",
+  "id": "vectorcraft",
+  "md5": "5354336169fd77da16f9ef9ea2bdc8fb",
+  "package": "vectorcraft",
+  "sha1": "bd7d71ab05f3bf8b616afacab0a2d8f1f706a369",
+  "sha256": "abcbbea108874d4fc34b8d4523bde3cdced0f2d8215ea50a824e70455da66513",
+  "size": 289289546,
+  "tag": "v0.26.0",
+  "verified": true,
+  "version": "0.26.0-1"
  },
  "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.deb": {
   "architecture": "amd64",
