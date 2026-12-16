@@ -1741,7 +1741,7 @@
   "verified": true,
   "version": "2.6.2-1"
  },
- "https://github.com/rgwood/systemctl-tui/releases/download/v0.7.0/systemctl-tui_0.7.0-1_amd64.deb": {
+ "https://github.com/rgwood/systemctl-tui/releases/download/v0.9.1/systemctl-tui_0.9.1-1_amd64.deb": {
   "architecture": "amd64",
   "control": [
    [
@@ -1750,7 +1750,7 @@
    ],
    [
     "Version",
-    "0.7.0-1"
+    "0.9.1-1"
    ],
    [
     "Architecture",
@@ -1774,7 +1774,7 @@
    ],
    [
     "Installed-Size",
-    "5081"
+    "5190"
    ],
    [
     "Depends",
@@ -1785,18 +1785,18 @@
     "A simple TUI for interacting with systemd services and their logs\n systemctl-tui is a fast, simple terminal user interface for interacting with\n systemd services and their logs. It can quickly browse service status and logs,\n and start/stop/restart/reload services."
    ]
   ],
-  "filename": "rgwood/systemctl-tui/releases/download/v0.7.0/systemctl-tui_0.7.0-1_amd64.deb",
+  "filename": "rgwood/systemctl-tui/releases/download/v0.9.1/systemctl-tui_0.9.1-1_amd64.deb",
   "id": "systemctl-tui",
-  "md5": "190bb07032f0073509ffe857355317d2",
+  "md5": "a7dba6560a7e524c093a40d01283ff24",
   "package": "systemctl-tui",
-  "sha1": "666bec09fb27f0c28441fee61449f3019fcd89df",
-  "sha256": "f59f08d855c89b138c6a657b16c8520e454cea2922b77dc8f5c09281c4a4c1c5",
-  "size": 1457152,
-  "tag": "v0.7.0",
+  "sha1": "a2ba253d808f4edbcf9f3a4dff8d375cb69be299",
+  "sha256": "07a167b016b4d198f738063c80eefdff438922dd7a79eae7cf8c812da5c50e12",
+  "size": 1491852,
+  "tag": "v0.9.1",
   "verified": true,
-  "version": "0.7.0-1"
+  "version": "0.9.1-1"
  },
- "https://github.com/rgwood/systemctl-tui/releases/download/v0.8.0/systemctl-tui_0.8.0-1_amd64.deb": {
+ "https://github.com/rgwood/systemctl-tui/releases/download/v0.9.2/systemctl-tui_0.9.2-1_amd64.deb": {
   "architecture": "amd64",
   "control": [
    [
@@ -1805,7 +1805,7 @@
    ],
    [
     "Version",
-    "0.8.0-1"
+    "0.9.2-1"
    ],
    [
     "Architecture",
@@ -1829,7 +1829,7 @@
    ],
    [
     "Installed-Size",
-    "5184"
+    "5312"
    ],
    [
     "Depends",
@@ -1840,83 +1840,16 @@
     "A simple TUI for interacting with systemd services and their logs\n systemctl-tui is a fast, simple terminal user interface for interacting with\n systemd services and their logs. It can quickly browse service status and logs,\n and start/stop/restart/reload services."
    ]
   ],
-  "filename": "rgwood/systemctl-tui/releases/download/v0.8.0/systemctl-tui_0.8.0-1_amd64.deb",
+  "filename": "rgwood/systemctl-tui/releases/download/v0.9.2/systemctl-tui_0.9.2-1_amd64.deb",
   "id": "systemctl-tui",
-  "md5": "24a6896bc84f0122f83dcb8aecd83781",
+  "md5": "11de961ba3fd948350a298e308817de1",
   "package": "systemctl-tui",
-  "sha1": "c0dc95ffcb72ba3510e667613d25aa98def27723",
-  "sha256": "ac5de860f054748fd6441884857d237630e413a711b7b99a21d6bf84ca653fa8",
-  "size": 1477696,
-  "tag": "v0.8.0",
+  "sha1": "e4099b4f3c782e2be153ded9708b72cb49148ad5",
+  "sha256": "8375239271527e53319a1dae68d0c86a1338c4cb84d0edafc7b1cc42b179ea53",
+  "size": 1527644,
+  "tag": "v0.9.2",
   "verified": true,
-  "version": "0.8.0-1"
- },
- "https://github.com/unslothai/unsloth/releases/download/v0.1.933-beta/Unsloth-Desktop-Ubuntu.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "unsloth"
-   ],
-   [
-    "Version",
-    "0.1.933-beta"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Installed-Size",
-    "42187"
-   ],
-   [
-    "Maintainer",
-    "Unsloth AI"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Homepage",
-    "https://unsloth.ai/"
-   ],
-   [
-    "Depends",
-    "libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0"
-   ],
-   [
-    "Recommends",
-    "gstreamer1.0-plugins-bad, gstreamer1.0-plugins-good, gstreamer1.0-libav"
-   ],
-   [
-    "Provides",
-    "unsloth-studio-desktop"
-   ],
-   [
-    "Conflicts",
-    "unsloth-studio-desktop"
-   ],
-   [
-    "Replaces",
-    "unsloth-studio-desktop"
-   ],
-   [
-    "Description",
-    "Unsloth Desktop App\n (none)"
-   ]
-  ],
-  "filename": "unslothai/unsloth/releases/download/v0.1.933-beta/Unsloth-Desktop-Ubuntu.deb",
-  "id": "unsloth",
-  "md5": "d049f327d3289f7852729d4afc68b4c4",
-  "package": "unsloth",
-  "sha1": "f4cd4695ca85ea9c1622719b72c1d857cda9dbf0",
-  "sha256": "d45a96ece090940b5cf345ffb64f2386ef7dea6fd43401125d2c463373289ad9",
-  "size": 24929962,
-  "tag": "v0.1.933-beta",
-  "verified": true,
-  "version": "0.1.933-beta"
+  "version": "0.9.2-1"
  },
  "https://github.com/unslothai/unsloth/releases/download/v0.1.934-beta/Unsloth-Desktop-Ubuntu.deb": {
   "architecture": "amd64",
@@ -1984,6 +1917,73 @@
   "tag": "v0.1.934-beta",
   "verified": true,
   "version": "0.1.934-beta"
+ },
+ "https://github.com/unslothai/unsloth/releases/download/v0.1.935-beta/Unsloth-Desktop-Ubuntu.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "unsloth"
+   ],
+   [
+    "Version",
+    "0.1.935-beta"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Installed-Size",
+    "43217"
+   ],
+   [
+    "Maintainer",
+    "Unsloth AI"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://unsloth.ai/"
+   ],
+   [
+    "Depends",
+    "libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0"
+   ],
+   [
+    "Recommends",
+    "gstreamer1.0-plugins-bad, gstreamer1.0-plugins-good, gstreamer1.0-libav"
+   ],
+   [
+    "Provides",
+    "unsloth-studio-desktop"
+   ],
+   [
+    "Conflicts",
+    "unsloth-studio-desktop"
+   ],
+   [
+    "Replaces",
+    "unsloth-studio-desktop"
+   ],
+   [
+    "Description",
+    "Unsloth Desktop App\n (none)"
+   ]
+  ],
+  "filename": "unslothai/unsloth/releases/download/v0.1.935-beta/Unsloth-Desktop-Ubuntu.deb",
+  "id": "unsloth",
+  "md5": "05da4915564471b2d8fd57d203214c66",
+  "package": "unsloth",
+  "sha1": "05f349f87435f70ea52c8d2e5110d6e66156766b",
+  "sha256": "5fce437fd2dd3aea2a3aaae5a7ae125b73aded891884376452a2574e9032a76e",
+  "size": 25858670,
+  "tag": "v0.1.935-beta",
+  "verified": true,
+  "version": "0.1.935-beta"
  },
  "https://github.com/winboat-org/winboat/releases/download/v0.9.1/winboat-0.9.1-amd64.deb": {
   "architecture": "amd64",
