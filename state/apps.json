@@ -1851,73 +1851,6 @@
   "verified": true,
   "version": "0.9.2-1"
  },
- "https://github.com/unslothai/unsloth/releases/download/v0.1.934-beta/Unsloth-Desktop-Ubuntu.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "unsloth"
-   ],
-   [
-    "Version",
-    "0.1.934-beta"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Installed-Size",
-    "42234"
-   ],
-   [
-    "Maintainer",
-    "Unsloth AI"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Homepage",
-    "https://unsloth.ai/"
-   ],
-   [
-    "Depends",
-    "libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0"
-   ],
-   [
-    "Recommends",
-    "gstreamer1.0-plugins-bad, gstreamer1.0-plugins-good, gstreamer1.0-libav"
-   ],
-   [
-    "Provides",
-    "unsloth-studio-desktop"
-   ],
-   [
-    "Conflicts",
-    "unsloth-studio-desktop"
-   ],
-   [
-    "Replaces",
-    "unsloth-studio-desktop"
-   ],
-   [
-    "Description",
-    "Unsloth Desktop App\n (none)"
-   ]
-  ],
-  "filename": "unslothai/unsloth/releases/download/v0.1.934-beta/Unsloth-Desktop-Ubuntu.deb",
-  "id": "unsloth",
-  "md5": "f69c2daffad07471d3da4e32b025b57e",
-  "package": "unsloth",
-  "sha1": "4ab84af1c284c17b4cbf4f055f163ba798a2a39c",
-  "sha256": "b0b71c60263fb709ac918fb1526a9292c8ec8d44d5c1673fdf5a33ff9b80ade8",
-  "size": 24978178,
-  "tag": "v0.1.934-beta",
-  "verified": true,
-  "version": "0.1.934-beta"
- },
  "https://github.com/unslothai/unsloth/releases/download/v0.1.935-beta/Unsloth-Desktop-Ubuntu.deb": {
   "architecture": "amd64",
   "control": [
@@ -1984,6 +1917,73 @@
   "tag": "v0.1.935-beta",
   "verified": true,
   "version": "0.1.935-beta"
+ },
+ "https://github.com/unslothai/unsloth/releases/download/v0.1.936-beta/Unsloth-Desktop-Ubuntu.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "unsloth"
+   ],
+   [
+    "Version",
+    "0.1.936-beta"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Installed-Size",
+    "43706"
+   ],
+   [
+    "Maintainer",
+    "Unsloth AI"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://unsloth.ai/"
+   ],
+   [
+    "Depends",
+    "libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0"
+   ],
+   [
+    "Recommends",
+    "gstreamer1.0-plugins-bad, gstreamer1.0-plugins-good, gstreamer1.0-libav"
+   ],
+   [
+    "Provides",
+    "unsloth-studio-desktop"
+   ],
+   [
+    "Conflicts",
+    "unsloth-studio-desktop"
+   ],
+   [
+    "Replaces",
+    "unsloth-studio-desktop"
+   ],
+   [
+    "Description",
+    "Unsloth Desktop App\n (none)"
+   ]
+  ],
+  "filename": "unslothai/unsloth/releases/download/v0.1.936-beta/Unsloth-Desktop-Ubuntu.deb",
+  "id": "unsloth",
+  "md5": "5db6db9744a279694f0f3ec47a4c40b8",
+  "package": "unsloth",
+  "sha1": "3482a140d30eacba2fd0d58ef7ff606a0f03f784",
+  "sha256": "6462a347e430d4d4bdcb49739f09671032f2a847933ab45813da22ee383eac40",
+  "size": 26341162,
+  "tag": "v0.1.936-beta",
+  "verified": true,
+  "version": "0.1.936-beta"
  },
  "https://github.com/winboat-org/winboat/releases/download/v0.9.1/winboat-0.9.1-amd64.deb": {
   "architecture": "amd64",
