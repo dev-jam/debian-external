@@ -1,63 +1,4 @@
 {
- "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "cadcraft"
-   ],
-   [
-    "Version",
-    "0.20.1-1"
-   ],
-   [
-    "Section",
-    "graphics"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "CADCraft maintainers <cadcraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "156066"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/cadcraft"
-   ],
-   [
-    "Description",
-    "Open-source computer-aided design and drafting: draft, dimension and plot 2D\n drawings with a familiar command line, object snaps, layers, dimensions, hatches\n and blocks. Opens and saves DXF and DWG; exports SVG and PNG.\n Includes cadcraft-cli, a headless converter and command runner."
-   ]
-  ],
-  "filename": "storytold/cadcraft/releases/download/v0.20.1/cadcraft-0.20.1-linux-x86_64.deb",
-  "id": "cadcraft",
-  "md5": "8453deb3ea8f5257891467d1d47f8099",
-  "package": "cadcraft",
-  "sha1": "c1866b3d5237a13b27bb3f0a2fd30a697061e978",
-  "sha256": "8e6ad1f487d6cd44dbcb73cd88ef1efb52252a2071094f2c23a468a641a06faa",
-  "size": 76474842,
-  "tag": "v0.20.1",
-  "verified": true,
-  "version": "0.20.1-1"
- },
  "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -116,6 +57,65 @@
   "tag": "v0.21.0",
   "verified": true,
   "version": "0.21.0-1"
+ },
+ "https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "cadcraft"
+   ],
+   [
+    "Version",
+    "0.22.1-1"
+   ],
+   [
+    "Section",
+    "graphics"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "CADCraft maintainers <cadcraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "211139"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/cadcraft"
+   ],
+   [
+    "Description",
+    "Open-source computer-aided design and drafting: draft, dimension and plot 2D\n drawings with a familiar command line, object snaps, layers, dimensions, hatches\n and blocks. Opens and saves DXF and DWG; exports SVG and PNG.\n Includes cadcraft-cli, a headless converter and command runner."
+   ]
+  ],
+  "filename": "storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-linux-x86_64.deb",
+  "id": "cadcraft",
+  "md5": "d31246ca2f657ce4c5431d111d3a1996",
+  "package": "cadcraft",
+  "sha1": "e80d6cf926154e8397f97e11c04c121d1fb9df2a",
+  "sha256": "1c3a0efad21aee1c34815b8d701451ccc146413ccb59727171ec4b1afa394c03",
+  "size": 98959398,
+  "tag": "v0.22.1",
+  "verified": true,
+  "version": "0.22.1-1"
  },
  "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-linux-x86_64.deb": {
   "architecture": "amd64",
