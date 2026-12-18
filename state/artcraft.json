@@ -1651,65 +1651,6 @@
   "verified": true,
   "version": "0.21.0-1"
  },
- "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "texturecraft"
-   ],
-   [
-    "Version",
-    "0.7.2-1"
-   ],
-   [
-    "Section",
-    "graphics"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "TextureCraft maintainers <texturecraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "145392"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/texturecraft"
-   ],
-   [
-    "Description",
-    "Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner."
-   ]
-  ],
-  "filename": "storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.deb",
-  "id": "texturecraft",
-  "md5": "3550bb045f79415171fd2990d30cf340",
-  "package": "texturecraft",
-  "sha1": "799b5d4be343b7bde998902b4332eee66af9adfb",
-  "sha256": "198b9adcbdc70ea8991660db4893c5c2d4713a11189210aa6184eb566cbbd579",
-  "size": 71704518,
-  "tag": "v0.7.2",
-  "verified": true,
-  "version": "0.7.2-1"
- },
  "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -1768,6 +1709,65 @@
   "tag": "v0.7.3",
   "verified": true,
   "version": "0.7.3-1"
+ },
+ "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "texturecraft"
+   ],
+   [
+    "Version",
+    "0.7.4-1"
+   ],
+   [
+    "Section",
+    "graphics"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "TextureCraft maintainers <texturecraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "147998"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/texturecraft"
+   ],
+   [
+    "Description",
+    "Open-source, native 3D texture painter that works the way texture artists\n expect. Paints PBR texture sets directly on glTF, FBX, COLLADA, USD, Alembic,\n OBJ, PLY and STL meshes with layers, masks, fills and smart materials; bakes mesh maps;\n exports texture sets for game engines. GPU viewport (wgpu).\n Includes texturecraft-cli, a headless converter and command runner."
+   ]
+  ],
+  "filename": "storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-x86_64.deb",
+  "id": "texturecraft",
+  "md5": "d708f09e200b393b9aeef052570e6b56",
+  "package": "texturecraft",
+  "sha1": "85fe12b0f97fb0fff8f946c1668b3816fcb53104",
+  "sha256": "88fbae93d45e94eb7844858d60e4061cbb8d5c1255bacba45a2237b0fb3a8127",
+  "size": 72881054,
+  "tag": "v0.7.4",
+  "verified": true,
+  "version": "0.7.4-1"
  },
  "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-x86_64.deb": {
   "architecture": "amd64",
