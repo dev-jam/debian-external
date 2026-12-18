@@ -361,61 +361,6 @@
   "verified": true,
   "version": "1.4.9~trixie"
  },
- "https://github.com/fastfetch-cli/fastfetch/releases/download/2.71.0/fastfetch-linux-amd64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35)"
-   ],
-   [
-    "Description",
-    "Fast neofetch-like system information tool\n fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance."
-   ],
-   [
-    "Homepage",
-    "https://github.com/fastfetch-cli/fastfetch"
-   ],
-   [
-    "Maintainer",
-    "Carter Li <zhangsongcui@live.cn>"
-   ],
-   [
-    "Package",
-    "fastfetch"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Section",
-    "devel"
-   ],
-   [
-    "Version",
-    "2.71.0"
-   ],
-   [
-    "Installed-Size",
-    "4542"
-   ]
-  ],
-  "filename": "fastfetch-cli/fastfetch/releases/download/2.71.0/fastfetch-linux-amd64.deb",
-  "id": "fastfetch",
-  "md5": "f41e52ed90c0c99303e1de6bfdc594f1",
-  "package": "fastfetch",
-  "sha1": "b70a7b0c5702bfe79a48a25b177b6a4c178bcffc",
-  "sha256": "6dc0b71c03e58f9f981a6b3c62b4fa3fb30b9d5ee9fa783302c91ea4c2a3600e",
-  "size": 1512482,
-  "tag": "2.71.0",
-  "verified": true,
-  "version": "2.71.0"
- },
  "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64.deb": {
   "architecture": "amd64",
   "control": [
@@ -470,6 +415,61 @@
   "tag": "2.72.0",
   "verified": true,
   "version": "2.72.0"
+ },
+ "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35)"
+   ],
+   [
+    "Description",
+    "Fast neofetch-like system information tool\n fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance."
+   ],
+   [
+    "Homepage",
+    "https://github.com/fastfetch-cli/fastfetch"
+   ],
+   [
+    "Maintainer",
+    "Carter Li <zhangsongcui@live.cn>"
+   ],
+   [
+    "Package",
+    "fastfetch"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Section",
+    "utils"
+   ],
+   [
+    "Version",
+    "2.73.0"
+   ],
+   [
+    "Installed-Size",
+    "4619"
+   ]
+  ],
+  "filename": "fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64.deb",
+  "id": "fastfetch",
+  "md5": "40442dd736edd06af6e51f62733b1514",
+  "package": "fastfetch",
+  "sha1": "dc1ada75125bef390c72903711a34dac335ae9fa",
+  "sha256": "fdda4908a634fcbd45e038a609b92dddda4929a3117ed4ea5bc6f472a5adaf92",
+  "size": 1537440,
+  "tag": "2.73.0",
+  "verified": true,
+  "version": "2.73.0"
  },
  "https://github.com/felixrieseberg/windows95/releases/download/v5.0.0/windows95_5.0.0_amd64.deb": {
   "architecture": "amd64",
@@ -1851,73 +1851,6 @@
   "verified": true,
   "version": "0.9.2-1"
  },
- "https://github.com/unslothai/unsloth/releases/download/v0.1.935-beta/Unsloth-Desktop-Ubuntu.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "unsloth"
-   ],
-   [
-    "Version",
-    "0.1.935-beta"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Installed-Size",
-    "43217"
-   ],
-   [
-    "Maintainer",
-    "Unsloth AI"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Homepage",
-    "https://unsloth.ai/"
-   ],
-   [
-    "Depends",
-    "libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0"
-   ],
-   [
-    "Recommends",
-    "gstreamer1.0-plugins-bad, gstreamer1.0-plugins-good, gstreamer1.0-libav"
-   ],
-   [
-    "Provides",
-    "unsloth-studio-desktop"
-   ],
-   [
-    "Conflicts",
-    "unsloth-studio-desktop"
-   ],
-   [
-    "Replaces",
-    "unsloth-studio-desktop"
-   ],
-   [
-    "Description",
-    "Unsloth Desktop App\n (none)"
-   ]
-  ],
-  "filename": "unslothai/unsloth/releases/download/v0.1.935-beta/Unsloth-Desktop-Ubuntu.deb",
-  "id": "unsloth",
-  "md5": "05da4915564471b2d8fd57d203214c66",
-  "package": "unsloth",
-  "sha1": "05f349f87435f70ea52c8d2e5110d6e66156766b",
-  "sha256": "5fce437fd2dd3aea2a3aaae5a7ae125b73aded891884376452a2574e9032a76e",
-  "size": 25858670,
-  "tag": "v0.1.935-beta",
-  "verified": true,
-  "version": "0.1.935-beta"
- },
  "https://github.com/unslothai/unsloth/releases/download/v0.1.936-beta/Unsloth-Desktop-Ubuntu.deb": {
   "architecture": "amd64",
   "control": [
@@ -1984,6 +1917,73 @@
   "tag": "v0.1.936-beta",
   "verified": true,
   "version": "0.1.936-beta"
+ },
+ "https://github.com/unslothai/unsloth/releases/download/v0.1.937-beta/Unsloth-Desktop-Ubuntu.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "unsloth"
+   ],
+   [
+    "Version",
+    "0.1.937-beta"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Installed-Size",
+    "43758"
+   ],
+   [
+    "Maintainer",
+    "Unsloth AI"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "https://unsloth.ai/"
+   ],
+   [
+    "Depends",
+    "libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0"
+   ],
+   [
+    "Recommends",
+    "gstreamer1.0-plugins-bad, gstreamer1.0-plugins-good, gstreamer1.0-libav"
+   ],
+   [
+    "Provides",
+    "unsloth-studio-desktop"
+   ],
+   [
+    "Conflicts",
+    "unsloth-studio-desktop"
+   ],
+   [
+    "Replaces",
+    "unsloth-studio-desktop"
+   ],
+   [
+    "Description",
+    "Unsloth Desktop App\n (none)"
+   ]
+  ],
+  "filename": "unslothai/unsloth/releases/download/v0.1.937-beta/Unsloth-Desktop-Ubuntu.deb",
+  "id": "unsloth",
+  "md5": "15dc1c73cd93c57f9e48819e34fd4086",
+  "package": "unsloth",
+  "sha1": "77ee594e31bc526a9b9a5abaadf67b2ecb4876ec",
+  "sha256": "9aa2e6790c7ae5e6c1652c46f484da09e098cb57d48ca9aadaaf52362450086d",
+  "size": 26395172,
+  "tag": "v0.1.937-beta",
+  "verified": true,
+  "version": "0.1.937-beta"
  },
  "https://github.com/winboat-org/winboat/releases/download/v0.9.1/winboat-0.9.1-amd64.deb": {
   "architecture": "amd64",
