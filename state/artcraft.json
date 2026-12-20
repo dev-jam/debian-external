@@ -471,65 +471,6 @@
   "verified": true,
   "version": "0.20.0-1"
  },
- "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "designcraft"
-   ],
-   [
-    "Version",
-    "0.21.1-1"
-   ],
-   [
-    "Section",
-    "graphics"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "DesignCraft maintainers <designcraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "271688"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/designcraft"
-   ],
-   [
-    "Description",
-    "Open-source, native page layout and publishing that works the way InDesign users expect.\n Spreads and parent pages, threaded text frames, paragraph and character styles, swatches,\n text wrap and a Knuth-Plass paragraph composer; IDML import and export.\n Includes designcraft-cli, a headless renderer and command runner."
-   ]
-  ],
-  "filename": "storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.deb",
-  "id": "designcraft",
-  "md5": "b76c83eb874e5e02c915b89973f2af3c",
-  "package": "designcraft",
-  "sha1": "25bfb8a2d88b645d57da3f4e067ec5a348ada62a",
-  "sha256": "29e1d9656ac49b8e87ec0b675c89c1357b44657705e347d5e006a26f9ee6a2e6",
-  "size": 140461238,
-  "tag": "v0.21.1",
-  "verified": true,
-  "version": "0.21.1-1"
- },
  "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -588,6 +529,65 @@
   "tag": "v0.22.0",
   "verified": true,
   "version": "0.22.0-1"
+ },
+ "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "designcraft"
+   ],
+   [
+    "Version",
+    "0.23.0-1"
+   ],
+   [
+    "Section",
+    "graphics"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "DesignCraft maintainers <designcraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "374172"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/designcraft"
+   ],
+   [
+    "Description",
+    "Open-source, native page layout and publishing that works the way InDesign users expect.\n Spreads and parent pages, threaded text frames, paragraph and character styles, swatches,\n text wrap and a Knuth-Plass paragraph composer; IDML import and export.\n Includes designcraft-cli, a headless renderer and command runner."
+   ]
+  ],
+  "filename": "storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-linux-x86_64.deb",
+  "id": "designcraft",
+  "md5": "7e4d5bfdef13acac06cdad9c37832147",
+  "package": "designcraft",
+  "sha1": "40a036bbcfe9564323fee18d07c96cda21ce232f",
+  "sha256": "af2cdd5a457ec400c3917e82d43c8867d5f40cd67a82ebc870ee3eb3eb7024bb",
+  "size": 187133188,
+  "tag": "v0.23.0",
+  "verified": true,
+  "version": "0.23.0-1"
  },
  "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.deb": {
   "architecture": "amd64",
