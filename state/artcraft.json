@@ -589,65 +589,6 @@
   "verified": true,
   "version": "0.23.0-1"
  },
- "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "effectcraft"
-   ],
-   [
-    "Version",
-    "0.25.1-1"
-   ],
-   [
-    "Section",
-    "graphics"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "EffectCraft maintainers <effectcraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "215122"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64"
-   ],
-   [
-    "Recommends",
-    "libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/effectcraft"
-   ],
-   [
-    "Description",
-    "Open-source motion graphics and visual effects compositor.\n Layers with keyframes and a graph editor, masks and shapes, text animators,\n expressions, 3D cameras and lights, over 300 effects and a render queue\n (H.264, HEVC, AV1, ProRes, WebM, image sequences); GPU compositing (wgpu).\n Includes effectcraft-cli, a headless renderer, command runner and MCP server."
-   ]
-  ],
-  "filename": "storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.deb",
-  "id": "effectcraft",
-  "md5": "ec02a224184db3a191fe313a11b80c92",
-  "package": "effectcraft",
-  "sha1": "a724d34e094f335a642e20a8fb948351fd274a6c",
-  "sha256": "78a52997f898fee7cd81e50d5768348b023b6b267d6946497d90e57cd9b62ebe",
-  "size": 91868438,
-  "tag": "v0.25.1",
-  "verified": true,
-  "version": "0.25.1-1"
- },
  "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -706,6 +647,65 @@
   "tag": "v0.26.0",
   "verified": true,
   "version": "0.26.0-1"
+ },
+ "https://github.com/storytold/effectcraft/releases/download/v0.27.0/effectcraft-0.27.0-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "effectcraft"
+   ],
+   [
+    "Version",
+    "0.27.0-1"
+   ],
+   [
+    "Section",
+    "graphics"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "EffectCraft maintainers <effectcraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "273183"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1, libasound2 | libasound2t64"
+   ],
+   [
+    "Recommends",
+    "libwayland-client0, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/effectcraft"
+   ],
+   [
+    "Description",
+    "Open-source motion graphics and visual effects compositor.\n Layers with keyframes and a graph editor, masks and shapes, text animators,\n expressions, 3D cameras and lights, over 300 effects and a render queue\n (H.264, HEVC, AV1, ProRes, WebM, image sequences); GPU compositing (wgpu).\n Includes effectcraft-cli, a headless renderer, command runner and MCP server."
+   ]
+  ],
+  "filename": "storytold/effectcraft/releases/download/v0.27.0/effectcraft-0.27.0-linux-x86_64.deb",
+  "id": "effectcraft",
+  "md5": "25d72f001dcd9efdfd85284abf0631d2",
+  "package": "effectcraft",
+  "sha1": "842429b6f6417993befc653e9a63288c273e8ebc",
+  "sha256": "b7a3384797d7a171d6c743e4ca3ea17191b3c0589163faa3d277b69c812a2897",
+  "size": 119358140,
+  "tag": "v0.27.0",
+  "verified": true,
+  "version": "0.27.0-1"
  },
  "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-linux-x86_64.deb": {
   "architecture": "amd64",
