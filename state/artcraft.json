@@ -1061,65 +1061,6 @@
   "verified": true,
   "version": "0.20.0-1"
  },
- "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "lightcraft"
-   ],
-   [
-    "Version",
-    "0.22.0-1"
-   ],
-   [
-    "Section",
-    "graphics"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "LightCraft maintainers <lightcraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "270814"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/lightcraft"
-   ],
-   [
-    "Description",
-    "Open-source, native photo library and raw developer that works the way\n Lightroom users expect. Import, rate, keyword and organise photos; develop\n raw files non-destructively with exposure, tone, color grading, masks and\n presets; GPU processing (wgpu). Includes lightcraft-cli, a headless renderer\n and command runner."
-   ]
-  ],
-  "filename": "storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.deb",
-  "id": "lightcraft",
-  "md5": "da9a57772622df60bacf8de00b8db4e0",
-  "package": "lightcraft",
-  "sha1": "0e27b725c6a26b70261a2c0c742dac08280826d6",
-  "sha256": "e386b65f7a064eee76441aa1894fe41e5f840e783d3a0c7ed6b5c9638bbb7b85",
-  "size": 134735976,
-  "tag": "v0.22.0",
-  "verified": true,
-  "version": "0.22.0-1"
- },
  "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -1178,6 +1119,65 @@
   "tag": "v0.23.0",
   "verified": true,
   "version": "0.23.0-1"
+ },
+ "https://github.com/storytold/lightcraft/releases/download/v0.24.0/lightcraft-0.24.0-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "lightcraft"
+   ],
+   [
+    "Version",
+    "0.24.0-1"
+   ],
+   [
+    "Section",
+    "graphics"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "LightCraft maintainers <lightcraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "375508"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/lightcraft"
+   ],
+   [
+    "Description",
+    "Open-source, native photo library and raw developer that works the way\n Lightroom users expect. Import, rate, keyword and organise photos; develop\n raw files non-destructively with exposure, tone, color grading, masks and\n presets; GPU processing (wgpu). Includes lightcraft-cli, a headless renderer\n and command runner."
+   ]
+  ],
+  "filename": "storytold/lightcraft/releases/download/v0.24.0/lightcraft-0.24.0-linux-x86_64.deb",
+  "id": "lightcraft",
+  "md5": "a2164a69fcae98e00d8aece59ebe69c6",
+  "package": "lightcraft",
+  "sha1": "5350a461357f022d02a995b4cb8d5ffc74f7346f",
+  "sha256": "532e8cc368faecd2ed2c7c78f305f414ea20d4d8e80e9a40886a055250b0475d",
+  "size": 177062650,
+  "tag": "v0.24.0",
+  "verified": true,
+  "version": "0.24.0-1"
  },
  "https://github.com/storytold/materialcraft/releases/download/v0.4.1/materialcraft-0.4.1-linux-x86_64.deb": {
   "architecture": "amd64",
