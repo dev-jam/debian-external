@@ -353,65 +353,6 @@
   "verified": true,
   "version": "0.21.3-1"
  },
- "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "deckcraft"
-   ],
-   [
-    "Version",
-    "0.19.1-1"
-   ],
-   [
-    "Section",
-    "editors"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "DeckCraft maintainers <deckcraft@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "213320"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libasound2 | libasound2t64, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/deckcraft"
-   ],
-   [
-    "Description",
-    "Open-source, native presentation app that works the way PowerPoint users\n expect. Themes, layouts, shapes, pictures, tables, charts, transitions and\n animations; opens and saves PowerPoint (.pptx) files; full-screen slide show\n with presenter view; GPU rendering (wgpu).\n Includes deckcraft-cli, a headless renderer and command runner."
-   ]
-  ],
-  "filename": "storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.deb",
-  "id": "deckcraft",
-  "md5": "7bd31bff86f172281195c822b0dc08aa",
-  "package": "deckcraft",
-  "sha1": "d5db45941a5c94f82333b3a34cc55fa45a213e5f",
-  "sha256": "a6ebfb4a230e569c8ae8848611bb9813378b351557bc07b6964d8a348d264459",
-  "size": 108054612,
-  "tag": "v0.19.1",
-  "verified": true,
-  "version": "0.19.1-1"
- },
  "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -470,6 +411,65 @@
   "tag": "v0.20.0",
   "verified": true,
   "version": "0.20.0-1"
+ },
+ "https://github.com/storytold/deckcraft/releases/download/v0.21.0/deckcraft-0.21.0-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "deckcraft"
+   ],
+   [
+    "Version",
+    "0.21.0-1"
+   ],
+   [
+    "Section",
+    "editors"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "DeckCraft maintainers <deckcraft@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "301353"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libasound2 | libasound2t64, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "libwayland-client0, libwayland-egl1, libx11-6, libx11-xcb1, libxkbcommon-x11-0, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/deckcraft"
+   ],
+   [
+    "Description",
+    "Open-source, native presentation app that works the way PowerPoint users\n expect. Themes, layouts, shapes, pictures, tables, charts, transitions and\n animations; opens and saves PowerPoint (.pptx) files; full-screen slide show\n with presenter view; GPU rendering (wgpu).\n Includes deckcraft-cli, a headless renderer and command runner."
+   ]
+  ],
+  "filename": "storytold/deckcraft/releases/download/v0.21.0/deckcraft-0.21.0-linux-x86_64.deb",
+  "id": "deckcraft",
+  "md5": "06e9491fc84543bc828f91c3a17ce734",
+  "package": "deckcraft",
+  "sha1": "d8f8d8e6b376673888c727f294d39464b3cf39ab",
+  "sha256": "dd2087429a1523dcec8b40bcf488b9d168f34732629a229903ffa145eb36e690",
+  "size": 139849580,
+  "tag": "v0.21.0",
+  "verified": true,
+  "version": "0.21.0-1"
  },
  "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.deb": {
   "architecture": "amd64",
