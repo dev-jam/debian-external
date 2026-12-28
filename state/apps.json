@@ -306,6 +306,61 @@
   "verified": true,
   "version": "1.4.11~trixie"
  },
+ "https://github.com/clementine-player/Clementine/releases/download/1.4.12/clementine_1.4.12.trixie_amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "clementine"
+   ],
+   [
+    "Version",
+    "1.4.12~trixie"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "David Sansome <me@davidsansome.com>"
+   ],
+   [
+    "Installed-Size",
+    "27994"
+   ],
+   [
+    "Depends",
+    "libasound2t64 (>= 1.0.16), libc6 (>= 2.38), libcdio19t64 (>= 2.1.0), libchromaprint1 (>= 1.3.2), libcurl4t64 (>= 7.16.2), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 4.0), libgl1, libglib2.0-0t64 (>= 2.80.0), libgpod4t64 (>= 0.6.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.8.0), libmtp9t64 (>= 1.1.0), libprotobuf32t64 (>= 3.21.12), libpulse0 (>= 0.99.1), libqt6concurrent6 (>= 6.1.2), libqt6core5compat6 (>= 6.6.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6network6 (>= 6.8.2), libqt6openglwidgets6 (>= 6.1.2), libqt6sql6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libqt6xml6 (>= 6.6.0), libsqlite3-0 (>= 3.6.11), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libtag2 (>= 2.0), libx11-6, zlib1g (>= 1:1.1.4), libqt6sql6-sqlite, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-ugly, gstreamer1.0-alsa, gstreamer1.0-pulseaudio, libprojectm-data | projectm-data"
+   ],
+   [
+    "Section",
+    "sound"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Homepage",
+    "http://www.clementine-player.org/"
+   ],
+   [
+    "Description",
+    "Modern music player and library organiser inspired by Amarok 1.4\n Clementine focuses on a fast and easy-to-use interface for searching and\n playing your music.\n .\n Features include:\n   * Search and play your local music library\n   * Listen to internet radio from Last.fm, SomaFM, IntergalacticFM, Magnatune,\n     Jamendo and Icecast\n   * Create smart playlists and dynamic playlists\n   * Tabbed playlists, import and export M3U, XSPF, PLS, ASX and CUE\n   * Visualisations from projectM\n   * Lyrics and artist biographies and photos\n   * Transcode music into MP3, Ogg Vorbis, Ogg Speex, FLAC or AAC\n   * Edit tags on MP3 and OGG files, organise your music\n   * Download missing album cover art from Last.fm\n   * Cross-platform - works on Windows, Mac OS X and Linux\n   * Native desktop notifications on Linux (libnotify) and Mac OS X (Growl)\n   * Remote control using a Wii Remote, MPRIS or the command-line\n   * Copy music to your iPod, iPhone, MTP or mass-storage USB player\n   * Queue manager"
+   ]
+  ],
+  "filename": "clementine-player/Clementine/releases/download/1.4.12/clementine_1.4.12.trixie_amd64.deb",
+  "id": "clementine",
+  "md5": "0bedc37b04f3faa7df2706072ef9bd82",
+  "package": "clementine",
+  "sha1": "23464bf77a477ab88d61aa1a1e8bef32847f8ec1",
+  "sha256": "f91d0d01463ae47c709471491127ecf217f3c782d31e26e0cceeb747a02fea25",
+  "size": 7279452,
+  "tag": "1.4.12",
+  "verified": true,
+  "version": "1.4.12~trixie"
+ },
  "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64.deb": {
   "architecture": "amd64",
   "control": [
@@ -1021,7 +1076,7 @@
   "verified": true,
   "version": "1.10.0-1"
  },
- "https://github.com/joske/yserver/releases/download/v1.9.0/yserver_1.9.0-1_amd64.deb": {
+ "https://github.com/joske/yserver/releases/download/v1.10.1/yserver_1.10.1-1_amd64.deb": {
   "architecture": "amd64",
   "control": [
    [
@@ -1030,7 +1085,7 @@
    ],
    [
     "Version",
-    "1.9.0-1"
+    "1.10.1-1"
    ],
    [
     "Architecture",
@@ -1042,7 +1097,7 @@
    ],
    [
     "Installed-Size",
-    "10906"
+    "11408"
    ],
    [
     "Depends",
@@ -1073,16 +1128,16 @@
     "modern X11 server written from scratch in Rust (DRM/KMS + Vulkan)\n yserver is a modern X11 server written from scratch in Rust. The goal is not\n to clone Xorg but to provide a practical X11 server that runs real desktop\n environments, window managers and applications on modern Linux while dropping\n legacy baggage (multiple screens, non-TrueColor visuals, indirect GLX, the\n DDX driver ABI, endian-swapped clients, and so on).\n .\n It drives the GPU directly through atomic DRM/KMS and composites with Vulkan.\n There is no seat manager: it opens /dev/dri and /dev/input directly, so the\n user running it needs access to both (see /usr/share/doc/yserver/setup.md).\n It runs full MATE/XFCE/Cinnamon/Plasma desktops and window managers such as\n FVWM3, e16 and wmaker, and implements a broad set of extensions (Composite,\n DAMAGE, DRI3, GLX, Present, RANDR, RENDER, SHAPE, SYNC, XFIXES, XInput, and\n more).\n .\n This package provides the standalone DRM/KMS server (yserver) and starty(1),\n a startx-style launcher for running it from a console."
    ]
   ],
-  "filename": "joske/yserver/releases/download/v1.9.0/yserver_1.9.0-1_amd64.deb",
+  "filename": "joske/yserver/releases/download/v1.10.1/yserver_1.10.1-1_amd64.deb",
   "id": "yserver",
-  "md5": "151cfb5758fc8d9f757194ef76f495c7",
+  "md5": "ce123d9bf078c5e4eeef43fd0b3ae3ed",
   "package": "yserver",
-  "sha1": "b3cfdf0b58c3607bfd79465db67249eb9fb03b9c",
-  "sha256": "dd2141c58cec010ec989c4198d7957f2e3656031a709be88e14ad1cefe2de952",
-  "size": 3149344,
-  "tag": "v1.9.0",
+  "sha1": "069f9bf1123b2151592c5f5ee1dad47facf76d41",
+  "sha256": "78fc8a3606482d976e62a01c1eabd924dac03e75619eb07fb0771a4ed4eb9a66",
+  "size": 3301076,
+  "tag": "v1.10.1",
   "verified": true,
-  "version": "1.9.0-1"
+  "version": "1.10.1-1"
  },
  "https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-linux-0.23.0.deb": {
   "architecture": "amd64",
