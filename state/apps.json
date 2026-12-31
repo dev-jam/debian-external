@@ -361,61 +361,6 @@
   "verified": true,
   "version": "1.4.12~trixie"
  },
- "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35)"
-   ],
-   [
-    "Description",
-    "Fast neofetch-like system information tool\n fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance."
-   ],
-   [
-    "Homepage",
-    "https://github.com/fastfetch-cli/fastfetch"
-   ],
-   [
-    "Maintainer",
-    "Carter Li <zhangsongcui@live.cn>"
-   ],
-   [
-    "Package",
-    "fastfetch"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Section",
-    "utils"
-   ],
-   [
-    "Version",
-    "2.73.0"
-   ],
-   [
-    "Installed-Size",
-    "4619"
-   ]
-  ],
-  "filename": "fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64.deb",
-  "id": "fastfetch",
-  "md5": "40442dd736edd06af6e51f62733b1514",
-  "package": "fastfetch",
-  "sha1": "dc1ada75125bef390c72903711a34dac335ae9fa",
-  "sha256": "fdda4908a634fcbd45e038a609b92dddda4929a3117ed4ea5bc6f472a5adaf92",
-  "size": 1537440,
-  "tag": "2.73.0",
-  "verified": true,
-  "version": "2.73.0"
- },
  "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-linux-amd64.deb": {
   "architecture": "amd64",
   "control": [
@@ -470,6 +415,61 @@
   "tag": "2.73.1",
   "verified": true,
   "version": "2.73.1"
+ },
+ "https://github.com/fastfetch-cli/fastfetch/releases/download/2.74.0/fastfetch-linux-amd64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35)"
+   ],
+   [
+    "Description",
+    "Fast neofetch-like system information tool\n fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance."
+   ],
+   [
+    "Homepage",
+    "https://github.com/fastfetch-cli/fastfetch"
+   ],
+   [
+    "Maintainer",
+    "Carter Li <zhangsongcui@live.cn>"
+   ],
+   [
+    "Package",
+    "fastfetch"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Section",
+    "utils"
+   ],
+   [
+    "Version",
+    "2.74.0"
+   ],
+   [
+    "Installed-Size",
+    "4671"
+   ]
+  ],
+  "filename": "fastfetch-cli/fastfetch/releases/download/2.74.0/fastfetch-linux-amd64.deb",
+  "id": "fastfetch",
+  "md5": "ee8a38ff5a5d8a11ba8a2ce7748f6e5b",
+  "package": "fastfetch",
+  "sha1": "735329970aafdb277af50a84fb41412e9348f22a",
+  "sha256": "7119da62107dff163d4856ade1a3dc084cc36c183656f6903f4c4560f9421c9a",
+  "size": 1565376,
+  "tag": "2.74.0",
+  "verified": true,
+  "version": "2.74.0"
  },
  "https://github.com/felixrieseberg/windows95/releases/download/v5.0.0/windows95_5.0.0_amd64.deb": {
   "architecture": "amd64",
