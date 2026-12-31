@@ -117,65 +117,6 @@
   "verified": true,
   "version": "0.22.1-1"
  },
- "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-linux-x86_64.deb": {
-  "architecture": "amd64",
-  "control": [
-   [
-    "Package",
-    "craft-anything"
-   ],
-   [
-    "Version",
-    "0.6.1-1"
-   ],
-   [
-    "Section",
-    "devel"
-   ],
-   [
-    "Priority",
-    "optional"
-   ],
-   [
-    "Architecture",
-    "amd64"
-   ],
-   [
-    "Maintainer",
-    "Craft Anything maintainers <craft-anything@storyteller.ai>"
-   ],
-   [
-    "Installed-Size",
-    "136927"
-   ],
-   [
-    "Depends",
-    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
-   ],
-   [
-    "Recommends",
-    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
-   ],
-   [
-    "Homepage",
-    "https://getartcraft.com/apps/craft-anything"
-   ],
-   [
-    "Description",
-    "Find out how any software works, then craft your own.\n Evidence-backed answers about programs, apps, files, websites and phones\n (executables, archives, web bundles, Android packages, WebAssembly), from a\n native desktop app, a CLI and an MCP server."
-   ]
-  ],
-  "filename": "storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-linux-x86_64.deb",
-  "id": "craft-anything",
-  "md5": "a673cbb037b380ca2347a020f3f54900",
-  "package": "craft-anything",
-  "sha1": "31e4b9066b15cd2d1a071a1938f21528fbc199db",
-  "sha256": "b9a4795a7c294bd266ad7e53d53d6f6761ac3d0207ee82d37b3c578463be8e4b",
-  "size": 71411420,
-  "tag": "v0.6.1",
-  "verified": true,
-  "version": "0.6.1-1"
- },
  "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-linux-x86_64.deb": {
   "architecture": "amd64",
   "control": [
@@ -234,6 +175,65 @@
   "tag": "v0.7.0",
   "verified": true,
   "version": "0.7.0-1"
+ },
+ "https://github.com/storytold/craft-anything/releases/download/v0.8.0/craft-anything-0.8.0-linux-x86_64.deb": {
+  "architecture": "amd64",
+  "control": [
+   [
+    "Package",
+    "craft-anything"
+   ],
+   [
+    "Version",
+    "0.8.0-1"
+   ],
+   [
+    "Section",
+    "devel"
+   ],
+   [
+    "Priority",
+    "optional"
+   ],
+   [
+    "Architecture",
+    "amd64"
+   ],
+   [
+    "Maintainer",
+    "Craft Anything maintainers <craft-anything@storyteller.ai>"
+   ],
+   [
+    "Installed-Size",
+    "151720"
+   ],
+   [
+    "Depends",
+    "libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libvulkan1 | libegl1"
+   ],
+   [
+    "Recommends",
+    "mesa-vulkan-drivers, libegl-mesa0, xdg-desktop-portal"
+   ],
+   [
+    "Homepage",
+    "https://getartcraft.com/apps/craft-anything"
+   ],
+   [
+    "Description",
+    "Find out how any software works, then craft your own.\n Evidence-backed answers about programs, apps, files, websites and phones\n (executables, archives, web bundles, Android packages, WebAssembly), from a\n native desktop app, a CLI and an MCP server."
+   ]
+  ],
+  "filename": "storytold/craft-anything/releases/download/v0.8.0/craft-anything-0.8.0-linux-x86_64.deb",
+  "id": "craft-anything",
+  "md5": "cc5c0dd7cb35dac75b145e510b7c3e6c",
+  "package": "craft-anything",
+  "sha1": "14f789606e532b0b14840862699d49cd7ae57c71",
+  "sha256": "18ff5da201d0dadfaeac5f41568dc9c689c405f0ccd1ffc5757e24a1522e42bb",
+  "size": 78453542,
+  "tag": "v0.8.0",
+  "verified": true,
+  "version": "0.8.0-1"
  },
  "https://github.com/storytold/craft-launcher/releases/download/v0.21.2/artcraft-launcher-0.21.2-linux-x86_64.deb": {
   "architecture": "amd64",
